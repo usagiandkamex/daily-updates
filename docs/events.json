@@ -1,22 +1,6 @@
 {
-  "generated_at": "2026-11-29T00:12:34Z",
+  "generated_at": "2026-11-30T01:03:18Z",
   "events": [
-    {
-      "title": "[Microsoft Build 参加レポート] 「NRF APAC’26 × Microsoft Build リキャップ」開催レポート ―AI時代の流通変革を、日本はどう描くか - Microsoft",
-      "event_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOS3ctaEV1aF8tWXdrZzQtdnNmaFZyZlhuTzEzUDhHRTVmZUM4N1Vvc2xYZ05yNXNwMmhvMkVmV1JvWnFIQ1Vpa2hOVVY0cHg2a1liOGxZejNqVEdFUk9WZkxJUzhUVDk4U25oQ2puTUdPeDl3MGt4Rm4tdDVKMVMwMTJkR0N2UGh6RzNOcVBsd1cxdThKOEhBWXQyb1ktWHlkd1AtaFRYYlVlRm9EeXFEakt1eHZwaW92Z2NqQlE5TmdJdUk?oc=5",
-      "started_at": "2026/08/31 16:00",
-      "place": "Seattle / オンライン",
-      "catch": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxOS3ctaEV1aF8tWXdrZzQtdnNmaFZyZlhuTzEzUDhHRTVmZUM4N1Vvc2xYZ05yNXNwMmhvMkVmV1JvWnFIQ1Vpa2hOVVY0cHg2a1liOGxZejNqVEdFUk9WZkxJUzhUVDk4U25oQ2puTU",
-      "vendor_event": true
-    },
-    {
-      "title": "[Google Cloud Next 参加レポート] Google Cloud Next Tokyo 2026イベントレポート～AIエージェントを支える「フルスタックAI」～ - SCSK株式会社",
-      "event_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUTUzNkZpNU1SeEljcWo1ZWhQQjNBc3dLRGd3VVEyZjZBeGxiNlpKeE9QYW9qUnl3UUNyRzduVFdBZ2xSMU11TG5CMVdaSWVlTk13V3RKNGF5RXdyblBGcU9DNkMzb3FDOHpueU1MZFpIMWxiOFgtSm9sYVo3VU1ncg?oc=5",
-      "started_at": "2026/08/31 16:00",
-      "place": "Las Vegas / オンライン",
-      "catch": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxOUTUzNkZpNU1SeEljcWo1ZWhQQjNBc3dLRGd3VVEyZjZBeGxiNlpKeE9QYW9qUnl3UUNyRzduVFdBZ2xSMU11TG5CMVdaSWVlTk13V3RKNGF5RXdyblBGcU9DNkMzb3FDOHpueU1MZF",
-      "vendor_event": true
-    },
     {
       "title": "[Google Cloud Next 参加レポート] Google Cloud Partner Tech Influencer Challenge 2026 / Google Cloud Next Tokyo 26 関連コンテンツのご紹介 - Google Cloud",
       "event_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMXFRRVEtcUV5WFpkelRMam9NdmZWbGx1MTUwN3FGLW1fQTZ3cG9OTXZZM1ZKUWlMUlA2Skt1YkI1RmtLRERVUHY0RDBOMEdhcUlGTmRBUVFpdXZkeWV4VzVCbGRjRzRrQ2R4aU1iY1lMSTZqZ2NLQ1l6M09lNXpEdUZtQnFaOEtMUERHSW9KdUc4YW1vOFZjVzJqN0tPVklRdWxXaHdFZk9CcGNmUFY0eHJBQUpHMmZ3WHZNbDk2TFh3RTB2ZnhLNWhB?oc=5",
@@ -55,14 +39,6 @@
       "started_at": "2026/10/10 21:54",
       "place": "Las Vegas / オンライン",
       "catch": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE1mZmpwdTA4a0RibFM1cHRrY3dzSnZiT0RBSUxhbVpyVDA2MzZSV1EyRVB0VDJkZHVhY1V3TTFYSnNVTkNWcHlScHpEc1cwU1VPRzYxMjZSN2JfcVlibkVranJYMlR6Zw?oc=5\" targe",
-      "vendor_event": true
-    },
-    {
-      "title": "[Google I/O 参加レポート] OpenAI、GPT-6 AstraとCodexをGoogle CloudのModel Gardenで提供へ - ニュースと統計 - IndexBox",
-      "event_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZFRuR211QXRzS3h3Q01TRHNnT2wySzl5V2lKdGdXZVdZZzBVUjdZaGZYeTRNWk5YSDNRZFVra2F1SjVzeGJsRWxsNWRxRjNmdmxCcDc2cndvUDdXb3FEQ2JyYXdKeGpmaU5JOUNxZ2N2R2kyeDFleEFTYjQwd194bTNGTng0NlZ0OERyT01pc3ZPeTRsU09PSUw1MEV4U0w0NHg4?oc=5",
-      "started_at": "2026/10/21 16:00",
-      "place": "Mountain View / オンライン",
-      "catch": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxNZFRuR211QXRzS3h3Q01TRHNnT2wySzl5V2lKdGdXZVdZZzBVUjdZaGZYeTRNWk5YSDNRZFVra2F1SjVzeGJsRWxsNWRxRjNmdmxCcDc2cndvUDdXb3FEQ2JyYXdKeGpmaU5JOUNxZ2",
       "vendor_event": true
     },
     {
@@ -106,14 +82,6 @@
       "vendor_event": true
     },
     {
-      "title": "[Microsoft Ignite] MicrosoftがAI戦略を大幅アップデート、Copilotは「仕事の新しいOS」へ。Salesforce連携やGPT-6.2提供も【Ignite 2026速報】 - 窓の杜",
-      "event_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5PSmpjRUZtd0NtSHI5cXpOQktGRXNBMDhTN0lWUDBCN0tQMHl2Q2I4RlNJS2dZejRnTS1uYnpucDlYdGRXanVyVkhESzhyRXN4MjRaa21wc3BCUEppZ1lXZmxZOUtYcF9q?oc=5",
-      "started_at": "2026/11/18 17:00",
-      "place": "Chicago / オンライン",
-      "catch": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE5PSmpjRUZtd0NtSHI5cXpOQktGRXNBMDhTN0lWUDBCN0tQMHl2Q2I4RlNJS2dZejRnTS1uYnpucDlYdGRXanVyVkhESzhyRXN4MjRaa21wc3BCUEppZ1lXZmxZOUtYcF9q?oc=5\" tar",
-      "vendor_event": true
-    },
-    {
       "title": "[Open Source Summit Japan] 「Open Source Summit Japan 2026」出展と講演のお知らせ【12 月 7 日 ～ 9 日開催】｜お知らせ - サイバートラスト",
       "event_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB3LVZiTTIwOVlac0lWUEVZV2d3cmxaSE41djRuS3RSUmRpcENMWWNaNDczdVk3YUF6YWpINVh4eEYtOUdDRDl1bE9DcEpaMi03UFdGUUg3SmRlbnd6Z2FpVkhKYnFsRnByaGMyMm9zUnVseEVsMDFtYmtPeFlDZw?oc=5",
       "started_at": "2026/11/18 17:00",
@@ -122,11 +90,35 @@
       "vendor_event": true
     },
     {
-      "title": "[GitHub Universe] 日本から参加した3人が注目するGitHubの新機能は？ GitHub Universe 2026の会場で聞いた現場の本音 - CodeZine",
+      "title": "[Microsoft Ignite] MicrosoftがAI戦略を大幅アップデート、Copilotは「仕事の新しいOS」へ。Salesforce連携やGPT-6.2提供も【Ignite 2026速報】 - 窓の杜",
+      "event_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5PSmpjRUZtd0NtSHI5cXpOQktGRXNBMDhTN0lWUDBCN0tQMHl2Q2I4RlNJS2dZejRnTS1uYnpucDlYdGRXanVyVkhESzhyRXN4MjRaa21wc3BCUEppZ1lXZmxZOUtYcF9q?oc=5",
+      "started_at": "2026/11/18 17:00",
+      "place": "Chicago / オンライン",
+      "catch": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE5PSmpjRUZtd0NtSHI5cXpOQktGRXNBMDhTN0lWUDBCN0tQMHl2Q2I4RlNJS2dZejRnTS1uYnpucDlYdGRXanVyVkhESzhyRXN4MjRaa21wc3BCUEppZ1lXZmxZOUtYcF9q?oc=5\" tar",
+      "vendor_event": true
+    },
+    {
+      "title": "[Microsoft Ignite] エヌビディアとマイクロソフト、IgniteでAzure Vera RubinシステムとオンデバイスAI推進を発表 - BigGo ファイナンス",
+      "event_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0zcEw3cFBFUlh4QTZXN19relZXQzZlTk96Ym16RXVzd0lwRGFFRm1TTFRKeFNjS2tGbl80QmxsV3pSLWZMNVFkeG5CUmJPSExkeHdzRGlYWFdWa1BLbmNWdjBFRlZTZ0pQcHpSZUZud1d5V2hj?oc=5",
+      "started_at": "2026/11/20 12:56",
+      "place": "Chicago / オンライン",
+      "catch": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE0zcEw3cFBFUlh4QTZXN19relZXQzZlTk96Ym16RXVzd0lwRGFFRm1TTFRKeFNjS2tGbl80QmxsV3pSLWZMNVFkeG5CUmJPSExkeHdzRGlYWFdWa1BLbmNWdjBFRlZTZ0pQcHpSZUZud1",
+      "vendor_event": true
+    },
+    {
+      "title": "[GitHub Universe 参加レポート] 日本から参加した3人が注目するGitHubの新機能は？ GitHub Universe 2026の会場で聞いた現場の本音 - CodeZine",
       "event_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5Va3FLdFBXVmtiZWdWNGlXZXFqTTk3a0JCeXREZk5PaF9lamVncnBoWlBSdG1TNEk0aVNadnZHYXFQR2c1VWhxQ3NyLTdWQWdOSnc?oc=5",
       "started_at": "2026/11/20 17:00",
       "place": "San Francisco / オンライン",
       "catch": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE5Va3FLdFBXVmtiZWdWNGlXZXFqTTk3a0JCeXREZk5PaF9lamVncnBoWlBSdG1TNEk0aVNadnZHYXFQR2c1VWhxQ3NyLTdWQWdOSnc?oc=5\" target=\"_blank\">日本から参加した3人が注目するG",
+      "vendor_event": true
+    },
+    {
+      "title": "[Microsoft Ignite 参加レポート] Microsoft、指示を待たずに仕事を進めるAI「Autopilot」 仕組みと利用条件は？ - マイナビニュース",
+      "event_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5pay1qbUY3OFN2dkdKVHZ5VDJCQTBrRVA4eHZRMnhhMER0dmFqRnAwM2JmTUR3MkY1TTBpX1F0WGNUNHpFY05zVU9OMGNXZDdDdnQwT092S2VLaFlaSlNXemtHemRXZWE5?oc=5",
+      "started_at": "2026/11/24 09:51",
+      "place": "Chicago / オンライン",
+      "catch": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE5pay1qbUY3OFN2dkdKVHZ5VDJCQTBrRVA4eHZRMnhhMER0dmFqRnAwM2JmTUR3MkY1TTBpX1F0WGNUNHpFY05zVU9OMGNXZDdDdnQwT092S2VLaFlaSlNXemtHemRXZWE5?oc=5\" tar",
       "vendor_event": true
     },
     {
@@ -154,14 +146,6 @@
       "vendor_event": true
     },
     {
-      "title": "[AWS re:Invent] 『【AWS re:Invent2026 現地レポート】注目の新サービス・最新技術をスペシャリストが解説』というテーマのウェビナーを開催 - ニコニコニュース",
-      "event_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5vNW9wVVdSZ2Y4NldoMGNTZHFmYnAwUmwtLWthSlFVZTNLcC12TGxfRy1NdkpySFducVhBNDBleUhjRG9PYXJxaDhnUWFiRjc4UW1kRV9xQzVHakpOYTVKc1JYQ2hMWWVI?oc=5",
-      "started_at": "2026/11/26 10:51",
-      "place": "Las Vegas / オンライン",
-      "catch": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE5vNW9wVVdSZ2Y4NldoMGNTZHFmYnAwUmwtLWthSlFVZTNLcC12TGxfRy1NdkpySFducVhBNDBleUhjRG9PYXJxaDhnUWFiRjc4UW1kRV9xQzVHakpOYTVKc1JYQ2hMWWVI?oc=5\" tar",
-      "vendor_event": true
-    },
-    {
       "title": "[AWS re:Invent 参加レポート] 『【AWS re:Invent2026 現地レポート】注目の新サービス・最新技術をスペシャリストが解説』というテーマのウェビナーを開催 - Excite エキサイト",
       "event_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBHZnpPX1hBLTA2NDBVeDdod3hWdklhRERMQkZrd3VRMDNzcDU3alVsWUJrcWlFWE1sXzdkTzkxRjlOeklFbVQ1ckhNeElZTTFDWlFudmdjSWIyVWU3MG5rR0JSSlhvcXRKellUazUzUVZKNV9GMUE?oc=5",
       "started_at": "2026/11/26 21:10",
@@ -170,44 +154,12 @@
       "vendor_event": true
     },
     {
-      "title": "CoderDojo赤羽 #77",
-      "event_url": "https://coderdojo-akabane.connpass.com/event/412133/",
-      "started_at": "2026/11/29 09:30",
+      "title": "勉強会のための勉強会",
+      "event_url": "https://fffff.connpass.com/event/414616/",
+      "started_at": "2026/11/30 19:00",
       "place": "東京都",
-      "catch": "メンターとして参加の方・ご見学も大歓迎です！お気軽に覗きに来てください",
-      "description": "新型コロナウィルス感染対策につきまして 以下のような基準を設けます。皆様のご協力、ご了承をお願いします。 ご自宅で体温を計測のうえ、もし発熱や体調不良などある場合は参加をご遠慮ください 会場についたら手洗いや手指の消毒やうがいなど予防をお願いします 会場ではマスク着用をお願いします 会場ではソーシャルディスタンスの確保にご協力ください 下記のような状況になった場合、中止する可能性があります。ご了承ください。 会場、あるいは地区からの中止や自粛要請があった場合 主催者やメンターの欠員が多数出た場合 付近の小中学校の学級閉鎖や子ども向け地域活動の中止など、地域としての対策の動きが多く見られた場合 このイベントについて こちら から過去の開催レポートも見ることができます。 CoderDojo赤羽 とは 子どものためのプログラミング道場 です。 CoderDojo は世界的（日本は こちら…"
-    },
-    {
-      "title": "『数理統計学 吉田朋宏著』勉強会 第1回",
-      "event_url": "https://ml-for-experts.connpass.com/event/411783/",
-      "started_at": "2026/11/29 10:00",
-      "place": "東京都",
-      "catch": "測度論を用いた数理統計学の勉強会です。より緻密な漸近理論が目標です。",
-      "description": "内容 『数理統計学』吉田朋宏著の勉強会です。 初回は第1章 確率分布(できれば第2章 線形推測論 も)を流し読みします。 第3章 統計的決定理論 から本格的に勉強会で読んでいきたいと思っていますが、取りこぼしがないように、また、復習が必要な内容の確認のために、軽く1,2章も扱います。 数理統計学の教科書の中でも、この本では精緻な漸近理論を学ぶことができます。（標本数を大きくしたときや、より高次の項まで考慮した場合の近似精度など。） 以下、進め方です。(ただし初回はもっとゆるく) 1. チェックポイントを決めて、そこまで各自で黙読 2. 黙読して疑問がある箇所を参加者が自由に挙げる 3. 疑問点や関連話題を議論 4. 1-3 を何回か回す 演習問題に取り組んだり、各自で読み進めていただくパートを設ける場合もありますが、聞くだけの参加も歓迎です！ 最初の10分で入室・準備とします。 場所…"
-    },
-    {
-      "title": "Google Developer Group DevFest Tokyo 2026",
-      "event_url": "https://gdg-tokyo.connpass.com/event/405628/",
-      "started_at": "2026/11/29 12:00",
-      "place": "東京都",
-      "catch": "Google の最先端 AI と「つくる・動かす」を極める。最先端 AI の開発手法と活用を学ぶ祭典",
-      "description": "Google Developer Group Tokyo が主催する年次技術カンファレンス「 GDG DevFest Tokyo 2026 」。 昨年は 600名以上のエンジニア が集まり熱狂を生んだ DevFest Tokyo。AI が劇的に進化した今年は、第一線のエキスパート陣を招き「 AI を前提とした 」最先端の開発手法や設計をさらに深掘りします。さらに、AI を活用して業務改善やものづくりに取り組むコードを書かない \"ビルダー\" (Builder) から、プロのエンジニアまで、 すべての人が知見を共有できる場へとパワーアップ！ Google の最先端 AI と「 つくる・動かす 」を極める1日を、一緒に作りましょう！ 重要なお知らせ 🔴 Opening & Keynote の YouTube Live 配信が決定しました！ オープニングと Keynote（ Keynote…"
-    },
-    {
-      "title": "[秋葉原] AI駆動開発 / LLM もくもく会 (初参加・初心者大歓迎！)",
-      "event_url": "https://weeyble-data.connpass.com/event/413277/",
-      "started_at": "2026/11/29 13:00",
-      "place": "東京都",
-      "catch": "",
-      "description": "AI駆動開発や大規模言語モデル（LLM）についての理解を深めるためのもくもく会です。 「LLMそのものを学びたい」「AI駆動開発を試したい」「生成AIを実務に取り入れたい」「普通にもくもく作業したい」など、目的は何でもOK。 初心者から実践ユーザーまで、誰でも気軽に参加できます。 キーワード: Claude Code / Codex / Gemini / OpenClaw / Cursor / Copilot / Kiro / MCP / ChatGPT / RAG / LangChain / LangGraph / Hugging Face / Prompt Engineering / LLMOps / Vector DB / 自然言語処理 / テスト自動化 / ドキュメント生成 / データパイプライン / DevOps自動化 / Databricks / MLflow / RPA…"
-    },
-    {
-      "title": "TokyuRuby会議17 参加者募集",
-      "event_url": "https://tokyurb.connpass.com/event/409955/",
-      "started_at": "2026/11/29 14:00",
-      "place": "東京都",
-      "catch": "",
-      "description": "TokyuRuby会議とは TokyuRuby会議は、東京で開催される Regional RubyKaigi です。 Ruby に興味を持つエンジニアが集う Tokyu.rb 主催の LT 大会です。 飲み食いしつつ、みんなでLTをして盛り上がろうというイベントです。 抽選LTを実施予定です！ 抽選LT発表者の指名は抽選により、当日会場にて行います！当たるかもしれません！ 今回も参加者のみなさんの投票により飯王、酒王、LT王を決定します！ 詳細は 公式ページ を御覧ください。 タイムテーブル 当日のスケジュール 13:30 開場 14:00 〜 15:30 ライトニングトーク第一部 なおさん (Tokyu.rb) 進行に関するご案内 会場スポンサー様 会場に関するご案内 会場スポンサー様 スポンサーセッション スポンサー様 スポンサーセッション スポンサー様 スポンサーセッション…"
+      "catch": "最近学んだこと・読んだ本・発表したいこと・学びたいことを持ち寄る会",
+      "description": "概要 最近学んだこと・読んだ本・発表したいこと・学びたいことを持ち寄る会です。 参加者同士で内容をレビューし、ディスカッションを通じて理解やアイデアを深めたり、交流から新たなテーマを見つけ、次回の勉強会の企画や共同プロジェクトの立ち上げにつなげることを目標としています。 事前に最近の自身の以下について簡単にまとめてもらい共有できるようにしてください！ - 学んだこと - 読んだ本 - 発表したいこと - 学びたいこ ルール 費用：1000円 開始時に自己紹介をお願いします 途中参加OK ドリンクの持ち込みOK ソフトドリンクを販売しています 電源・Wi-Fi・モニターは自由に利用できます 当日の参加表明もOKです！ 場所 東京都千代田区神田佐久間町3丁目37-1 山茂登ビル 3F…"
     },
     {
       "title": "AI DRIVEN｜みんなのAI活用術を持ち寄るミートアップ",
