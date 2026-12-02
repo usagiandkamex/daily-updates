@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T08:49:08Z",
+  "generated_at": "2026-12-02T15:24:25Z",
   "events": [
     {
       "title": "[Google Cloud Next 参加レポート] Google Cloud Partner Tech Influencer Challenge 2026 / Google Cloud Next Tokyo 26 関連コンテンツのご紹介 - Google Cloud",
@@ -106,6 +106,14 @@
       "vendor_event": true
     },
     {
+      "title": "[Microsoft Ignite] エヌビディアとマイクロソフト、IgniteでAzure Vera RubinシステムとオンデバイスAI推進を発表 - BigGo ファイナンス",
+      "event_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0zcEw3cFBFUlh4QTZXN19relZXQzZlTk96Ym16RXVzd0lwRGFFRm1TTFRKeFNjS2tGbl80QmxsV3pSLWZMNVFkeG5CUmJPSExkeHdzRGlYWFdWa1BLbmNWdjBFRlZTZ0pQcHpSZUZud1d5V2hj?oc=5",
+      "started_at": "2026/11/20 12:56",
+      "place": "Chicago / オンライン",
+      "catch": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE0zcEw3cFBFUlh4QTZXN19relZXQzZlTk96Ym16RXVzd0lwRGFFRm1TTFRKeFNjS2tGbl80QmxsV3pSLWZMNVFkeG5CUmJPSExkeHdzRGlYWFdWa1BLbmNWdjBFRlZTZ0pQcHpSZUZud1",
+      "vendor_event": true
+    },
+    {
       "title": "[GitHub Universe] 日本から参加した3人が注目するGitHubの新機能は？ GitHub Universe 2026の会場で聞いた現場の本音 - CodeZine",
       "event_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5Va3FLdFBXVmtiZWdWNGlXZXFqTTk3a0JCeXREZk5PaF9lamVncnBoWlBSdG1TNEk0aVNadnZHYXFQR2c1VWhxQ3NyLTdWQWdOSnc?oc=5",
       "started_at": "2026/11/20 17:00",
@@ -131,83 +139,67 @@
     },
     {
       "title": "[Open Source Summit Japan] Open Source Summit Japan - 日経クロステック",
-      "event_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQUFnYTNhYkhVa2R6NFBXU1pXdlh3TXljWkxPSk9OWFRWa05TSWNzaW5DSkRzR0pKUHNONXV6NEJ1d20wVGtyQ1U3bEJhVXNUanpFclZLWkJabUh4SldaZms4TklCRk84amwwbkE0ei1WNzc3VjQwN0QtMjBQU0psd2FqeHVjSHNrRXFxdktSaw?oc=5",
-      "started_at": "2026/11/25 19:37",
+      "event_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOLXFxMFM0c1l1dWVKaFpmbXNCT2dEemtnbjJXaXVXMnAtaFd1WFMyYzRJOWs0VWEwWldVQ2gwcy0xMElXV1JxUm53NFEzek5pUnV2RWFmczBJbnV2bUUyenB3MnZMd2J0blZGdWFsT1cwam5QNXFJOXFYb2VvTWdxbWJCYUR0R0hSeVdoM3pTUlpFOE5BYVRBQXZueWZOUEdlY29SSnNIc0Y2bTR4NjVTdXdzcFRVMmZMLVpxYnBmRm5vTGhYTllzYmVWZHY0M2xuYWNLb2lxN0lfQ1Vv?oc=5",
+      "started_at": "2026/11/25 17:00",
       "place": "東京 / オンライン",
-      "catch": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxNQUFnYTNhYkhVa2R6NFBXU1pXdlh3TXljWkxPSk9OWFRWa05TSWNzaW5DSkRzR0pKUHNONXV6NEJ1d20wVGtyQ1U3bEJhVXNUanpFclZLWkJabUh4SldaZms4TklCRk84amwwbkE0ei",
+      "catch": "<a href=\"https://news.google.com/rss/articles/CBMi3AFBVV95cUxOLXFxMFM0c1l1dWVKaFpmbXNCT2dEemtnbjJXaXVXMnAtaFd1WFMyYzRJOWs0VWEwWldVQ2gwcy0xMElXV1JxUm53NFEzek5pUnV2RWFmczBJbnV2bUUyenB3MnZMd2J0blZGdWFsT1",
       "vendor_event": true
     },
     {
-      "title": "[AWS re:Invent 参加レポート] 『【AWS re:Invent2026 現地レポート】注目の新サービス・最新技術をスペシャリストが解説』というテーマのウェビナーを開催 - PR TIMES",
-      "event_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBOWFk1azNERW45b09KWWhad2pEcmV0Q0ZEa0ZrMUhCbzNsTVhSMEI0QllwY3g5enVlVkxFaUkwZWZVM3A2cDFJZjFqcGxUbENqU2lfVW16VE94SjU4blptTVhtZ0otdHd3b1E?oc=5",
-      "started_at": "2026/11/26 09:00",
+      "title": "[Open Source Summit Japan] Open Source Summit Japan - 日経クロステック",
+      "event_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPY0R6U0J2RGxsZFV2ZXFlbXFBcmtON0otTkJ5OGRsNHdkQ1V6OGNZWnltU3lmY1NVaGNMczdPTnBXNldRTk9mNkZFYzUwNkJydHlxcTcxazV3OURPb3lnYXhaZTV3d054NzhNV0RqVVpiZy12TnNlbnNSR2FydWI4dm9aeXBPLXN3Q25rYkh3OA?oc=5",
+      "started_at": "2026/11/25 19:35",
+      "place": "東京 / オンライン",
+      "catch": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxPY0R6U0J2RGxsZFV2ZXFlbXFBcmtON0otTkJ5OGRsNHdkQ1V6OGNZWnltU3lmY1NVaGNMczdPTnBXNldRTk9mNkZFYzUwNkJydHlxcTcxazV3OURPb3lnYXhaZTV3d054NzhNV0RqVV",
+      "vendor_event": true
+    },
+    {
+      "title": "[NVIDIA GTC] NVIDIAのドイツでの最新発表内容を紹介、新開発のヒューマノイドも／リョーサン菱洋 - robot digest",
+      "event_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4wb1pkcGxpRHFvZ2JpWVhZaGpfeEZmdlp1Sk52cXhpNHh1aVl5aUplTEhReml5UmtYLUVIcEVvT2pRZHlZMXU2N2VIQTl1QTQybTJDcG9WeWlieHR2YXdiS3lFME5ZUExsTHZr?oc=5",
+      "started_at": "2026/11/26 06:03",
+      "place": "San Jose / オンライン",
+      "catch": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE4wb1pkcGxpRHFvZ2JpWVhZaGpfeEZmdlp1Sk52cXhpNHh1aVl5aUplTEhReml5UmtYLUVIcEVvT2pRZHlZMXU2N2VIQTl1QTQybTJDcG9WeWlieHR2YXdiS3lFME5ZUExsTHZr?oc=5\"",
+      "vendor_event": true
+    },
+    {
+      "title": "[AWS re:Invent] 『【AWS re:Invent2026 現地レポート】注目の新サービス・最新技術をスペシャリストが解説』というテーマのウェビナーを開催 - ニコニコニュース",
+      "event_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5vNW9wVVdSZ2Y4NldoMGNTZHFmYnAwUmwtLWthSlFVZTNLcC12TGxfRy1NdkpySFducVhBNDBleUhjRG9PYXJxaDhnUWFiRjc4UW1kRV9xQzVHakpOYTVKc1JYQ2hMWWVI?oc=5",
+      "started_at": "2026/11/26 10:51",
       "place": "Las Vegas / オンライン",
-      "catch": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTFBOWFk1azNERW45b09KWWhad2pEcmV0Q0ZEa0ZrMUhCbzNsTVhSMEI0QllwY3g5enVlVkxFaUkwZWZVM3A2cDFJZjFqcGxUbENqU2lfVW16VE94SjU4blptTVhtZ0otdHd3b1E?oc=5\" ",
+      "catch": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE5vNW9wVVdSZ2Y4NldoMGNTZHFmYnAwUmwtLWthSlFVZTNLcC12TGxfRy1NdkpySFducVhBNDBleUhjRG9PYXJxaDhnUWFiRjc4UW1kRV9xQzVHakpOYTVKc1JYQ2hMWWVI?oc=5\" tar",
       "vendor_event": true
     },
     {
-      "title": "毎週火曜にやってる！プログラミング&ITなんでも勉強部屋（12月第3週）",
-      "event_url": "https://hfs.connpass.com/event/411237/",
-      "started_at": "2026/12/15 19:00",
-      "place": "東京都",
-      "catch": "毎週火曜にやってる、もくもく勉強部屋！！",
-      "description": "#プログラミング勉強部屋 #eLV勉強会 毎週火曜やってます!! ※その他の火曜も参加希望の場合は このリンク からお願いします！ どんなイベント？ 一人だと、自宅だと、だらけちゃって自分に負けちゃう！やる気はあるのに進まない......心配ありません、人間そんなものです（笑）そこで、以下の環境を用意しております！！ なんとなく学習モードに切り替わることのできる「場」 一人ではなく同じような学習テーマをもった「仲間」 毎週火曜日開催！ 無言、途中参加、途中退出、ちょっと抜けてまた戻ってくる、などなど自由です。 ゆる〜くやっているので、お気軽にご参加ください。 参加者ってどんなことやっているの？ ・プログラミングの勉強 ・ネットワークやCloudの勉強 ・書籍を読む ・会社の仕事を仕上げる ・各種資料を作成する ・ブログなどの記事を書く ・統計や数学など基礎的な勉強 ・その他なんでも！…"
+      "title": "[Microsoft Ignite 参加レポート] Windows Server 2028の新機能まとめ、2025から何が変わる？ - マイナビニュース",
+      "event_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ib0hOVV9sQ0VWbmppQVVmcVBROWZ1OTJwLUZiTnU2VG1oMUJHZVVlZGVDR0MwbGtybjUtMFpXXzRRalpkTzBLamVMdWxNYmJOc1Z5NlA1M2g4ZDVVemhDbmE2cGZhTzZF?oc=5",
+      "started_at": "2026/11/30 12:17",
+      "place": "Chicago / オンライン",
+      "catch": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ib0hOVV9sQ0VWbmppQVVmcVBROWZ1OTJwLUZiTnU2VG1oMUJHZVVlZGVDR0MwbGtybjUtMFpXXzRRalpkTzBLamVMdWxNYmJOc1Z5NlA1M2g4ZDVVemhDbmE2cGZhTzZF?oc=5\" tar",
+      "vendor_event": true
     },
     {
-      "title": "OCIjp #76 Oracle Cloud Infrastructure ユーザーグループ",
-      "event_url": "https://fullenergy-oci.connpass.com/event/412802/",
-      "started_at": "2026/12/15 19:00",
-      "place": "東京都",
-      "catch": "大忘年会",
-      "description": "【開催概要】 今回は「ハイブリット開催」となりますのでご注意ください!! 日時：2026年12月15日(火) 19:00-20:30 現地参加：日本オラクル社 本社オフィス( 東京都港区北青山2-5-8 オラクル青山センター ) 名刺の持参をお願いします。 オンライン参加：Zoom ＊参加者にのみ、こちらのページでzoomURLをご案内します。 【タイムテーブル】（暫定・変更になる可能性もございます） 時間 内容 登壇者・備考 19:00-19:10 オープニング OCIjp運営 19:10-19:20 LT大会① 株式会社フルエナジー 木原 19:20-19:30 LT大会② 株式会社エーピーコミュニケーションズ 坂口 19:30-19:40 LT大会③ 株式会社Cloudii 19:40-19:50 LT大会④ Shinichiro Otsuka（Oracle ACE…"
+      "title": "[KubeCon 参加レポート] KubeCon Europe 2026からAIを生成するデータのBoM(DBoM)が重要だと訴えるExpansoのCEOにインタビュー - thinkit.co.jp",
+      "event_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1GclJscEJmaDYyVnZPU2dHRVpWaFlucWNNbXFOb2gxSXpBTHVlX1VFN0RIN29CaVphd1ZTZXR5ZEdrUGdiN1hKU3V2RQ?oc=5",
+      "started_at": "2026/12/01 09:33",
+      "place": "現地開催 / オンライン",
+      "catch": "<a href=\"https://news.google.com/rss/articles/CBMiS0FVX3lxTE1GclJscEJmaDYyVnZPU2dHRVpWaFlucWNNbXFOb2gxSXpBTHVlX1VFN0RIN29CaVphd1ZTZXR5ZEdrUGdiN1hKU3V2RQ?oc=5\" target=\"_blank\">KubeCon Europe 2026からAIを生",
+      "vendor_event": true
     },
     {
-      "title": "COEFL Go-JP #5",
-      "event_url": "https://gophers-ex.connpass.com/event/412782/",
-      "started_at": "2026/12/15 19:30",
-      "place": "東京都",
-      "catch": "Gophers EXがお送りする、日英の二言語勉強会",
-      "description": "COEFL Go-JP #5 日本Goコミュニティの海外進出を手助けするプロジェクト、Gophers EX。 このプロジェクトの一環として、日英の二言語勉強会COEFL Go-JPを開催します！ Welcome to COEFL Go-JP, a bilingual tech event in Japan focused on the Go language! This event is part of the Gophers EX project, which encourages folks from the Japanese Go community to join and speak at international conferences. COEFL Go-JPとは？ / What is COEFL Go-JP? COEFL Go-JP = Conference of…"
+      "title": "[AWS re:Invent] AWSの「re:Invent 2026」が開幕――オープンウエイトモデル「Ergo」や推論特化の「Trainium3SR」などを発表、MUFGとの協業拡大も明らかに - クラウド Watch",
+      "event_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1JS0FMckJNbXdJRjJET2ozVWxpTFoyV3g3Q1RnanQ3QlVkMVBrdEc2blFIaEpWY3Y5S0dKMlFQakUyVnJYU1JrenVfMERlekdIcjYxV2FQb0s3a0VkT3o2XzB6RlNWV0xH?oc=5",
+      "started_at": "2026/12/02 06:15",
+      "place": "Las Vegas / オンライン",
+      "catch": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE1JS0FMckJNbXdJRjJET2ozVWxpTFoyV3g3Q1RnanQ3QlVkMVBrdEc2blFIaEpWY3Y5S0dKMlFQakUyVnJYU1JrenVfMERlekdIcjYxV2FQb0s3a0VkT3o2XzB6RlNWV0xH?oc=5\" tar",
+      "vendor_event": true
     },
     {
-      "title": "一般社団法人PyCon JP Association運営会議 #84",
-      "event_url": "https://pyconjp-staff.connpass.com/event/406473/",
-      "started_at": "2026/12/15 19:30",
-      "place": "東京都",
-      "catch": "",
-      "description": "概要 2〜3ヶ月に一回ほど開催している 一般社団法人PyCon JP Association の運営会議です 毎年開催しているPyCon JPイベントの他にも以下のようなことについて議論しています Python Boot Camp PyLadies Caravan Python Boot Camp Caravan その他コミュニティ支援など 過去の議事録は 一般社団法人PyCon JP Associaion運営会議 から参照できます 一般社団法人PyCon JP Associationの活動に興味がある人はぜひ「オブザーバー枠」で参加して、会議に参加してください(会議での発言もご自由にどうぞ) リモート参加も可能です。ZoomのURLを事前にconnpass経由でメールでお知らせします。 会場へのアクセス オンラインとオフラインのハイブリッドです"
-    },
-    {
-      "title": "Originator Profile Tech Meetup #02",
-      "event_url": "https://originator-profile.connpass.com/event/414732/",
-      "started_at": "2026/12/16 14:00",
-      "place": "東京都",
-      "catch": "デジタル空間に、もっと信頼を。",
-      "description": "「デジタル空間にもっと信頼を。」 偽・誤情報が広がるなかで、コンテンツの発信者と、その内容が本来のものであることを確かめられるようにする Originator Profile (OP) 技術。新聞社や自治体のサイトでの導入、CMS の対応、導入を支えるサービスの提供が、すでに始まっています。 Originator Profile 技術コミュニティの第2回となる今回は、OP 技術の「設計」に踏み込みます。 OP 全体のアーキテクチャと設計思想、コンテンツに対する署名である CA (Content Attestation) の詳細設計を、仕様の検討と実装に携わってきたメンバーが解説します。 後半は、参加者の皆さんから寄せられた質問をお題に、登壇者と参加者でディスカッションします。あわせて、リリースを控えた新しいブラウザ拡張機能と、標準化の最新動向もご紹介します。…"
-    },
-    {
-      "title": "2026 Japan VMUG Christmas Meeting",
-      "event_url": "https://vmug-jp.connpass.com/event/411186/",
-      "started_at": "2026/12/16 14:00",
-      "place": "東京都",
-      "catch": "",
-      "description": "🎄 2026 年 Japan VMUG Christmas Meeting 開催 🎄 一年間，Japan VMUG の活動にご参加・ご協力いただいたみなさま，本当にありがとうございました！今年の締めくくりとして，NetApp 様，Networld 様，VMware by Broadcom 様との毎年恒例のクリスマス特別コラボレーションイベントを開催します。仮想化・インフラ界隈の 2026 年を振り返りつつ，日頃なかなか会えないメンバーとも直接顔を合わせて語り合える貴重な機会です。初めての方も常連の方も，みなさまのご参加をお待ちしています！ ※参加者へのご連絡 会場でプレゼント交換を行いますので，参加者の方はプレゼント（ 1000 円 〜 1500 円程度 ）をご持参ください．…"
-    },
-    {
-      "title": "【What's Next Geo】第3回　場所を読む ― GeoAIの現在地",
-      "event_url": "https://pss.connpass.com/event/413574/",
-      "started_at": "2026/12/16 18:00",
-      "place": "東京都",
-      "catch": "~今どこまでできて、何が課題か~",
-      "description": "What's Next Geo第3回を「GeoAI」をテーマに、12月16日（水）18:00〜20:00に第1回と同じ新東京ビル4階で開催します。定員は20名です。 項目 内容 イベント名 【What's Next Geo】第3回 場所を読む ― GeoAIの現在地 日時 2026年12月16日（水）18:00〜20:00（開場 17:45） 会場 新東京ビル4階 JOIN（東京・丸の内） 主催 Pacific Spatial Solutions 株式会社（PSS） 話題提供 厳網林先生（慶應義塾大学名誉教授、note「GeoAI最前線」執筆）、伊勢（PSS、note「GeoAI」マガジン執筆） 形式 対面、話題提供＋ディスカッション＋交流会（ドリンク・軽食付き） 参加費 無料（これまで通りドリンク・軽食を無料で提供） 定員 20名 申込 connpassのイベントページで事前登録…"
-    },
-    {
-      "title": "JEDAI 2026 忘年会 Meetup! 技術トーク & Databricksクイズ大会",
-      "event_url": "https://jedai.connpass.com/event/411194/",
-      "started_at": "2026/12/16 18:00",
-      "place": "東京都",
-      "catch": "技術トークとクイズ大会で、2026年のJEDAIを締めくくろう！",
-      "description": "JEDAI 2026 忘年会 Meetup! 技術トーク & Databricksクイズ大会 @ MKI表参道 12月のMeetupは、2026年最後のJEDAIとして、三井情報様の表参道オフィスにて忘年会を開催いたします！自動運転AI用のデータセット作成基盤、Unity GatewayとMCPサービスの検証、数万人規模のEntra IDグループをAzure Databricksに追従させる取り組みの3つの発表をお届けします。発表後は乾杯して、ちょっとマニアックなDatabricksクイズ大会もある雑談タイムで一年を締めくくりましょう。景品もご用意しています。ぜひお気軽にご参加ください！ ⚠️ 現地参加には、氏名・会社名・メールアドレスの入力が必要です 入館申請のため、申込時のアンケートで入力してください。入力のない方は入館できません。…"
+      "title": "[Microsoft Ignite 参加レポート] 今年のMicrosoft年次イベントはなぜ「驚きが少ない」のか Copilotの注目アプデを総まとめ - ITmedia",
+      "event_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9nUmZlLVY4NnVUTTlDRnJ3cVBxalVFSXpmYkNOU0psSmpkLURidDNBa3dDdG9OaVZ6bXZEdmE4MWoyQUJURjllQ0hfaXFuNEh1dGVEVEYyZlVVUER1dE1nZDVBN2NEeFpFZ21zZQ?oc=5",
+      "started_at": "2026/12/02 08:00",
+      "place": "Chicago / オンライン",
+      "catch": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE9nUmZlLVY4NnVUTTlDRnJ3cVBxalVFSXpmYkNOU0psSmpkLURidDNBa3dDdG9OaVZ6bXZEdmE4MWoyQUJURjllQ0hfaXFuNEh1dGVEVEYyZlVVUER1dE1nZDVBN2NEeFpFZ21zZQ?oc=",
+      "vendor_event": true
     },
     {
       "title": "【提携サークル限定】学生×企業エンジニア LT会 #1 「サークル開発から現場のチーム開発へ」",
@@ -215,7 +207,7 @@
       "started_at": "2026/12/16 18:30",
       "place": "東京都",
       "catch": "企業エンジニアのLT×学生LT×交流会｜12/16（水）渋谷・軽食つき",
-      "description": "概要 レバテックルーキーと提携しているプログラミングサークルの学生と、Web系企業の現役エンジニアが集まるオフラインLT会です。 テーマは 「チーム開発」 。学生LT（5～6分）ではサークルやハッカソンで作ったもの、企業LT（10分）では現場でチーム開発がどう回っているかを、それぞれ発表します。後半は企業ごとの座談会で、軽食を取りながら3社すべてのエンジニアと直接話せます。 LTは希望者のみです。 聴講と座談会だけの参加も大歓迎で、「企業のエンジニアと話してみたい」「他サークルの学生と知り合いたい」という方にこそ来ていただきたい会です。 登壇企業 株式会社ディー・エヌ・エー 株式会社ギフティ 決まり次第追記します 各社の登壇者・LTタイトルは決まり次第追記します。 こんな方におすすめ サークルでチーム開発をしていて、現場との違いを知りたい…"
+      "description": "概要 レバテックルーキーと提携しているプログラミングサークルの学生と、Web系企業の現役エンジニアが集まるオフラインLT会です。 テーマは 「チーム開発」 。学生LT（5～6分）ではサークルやハッカソンで作ったもの、企業LT（10分）では現場でチーム開発がどう回っているかを、それぞれ発表します。後半は企業ごとの座談会で、軽食を取りながら3社すべてのエンジニアと直接話せます。 LTは希望者のみです。 聴講と座談会だけの参加も大歓迎で、「企業のエンジニアと話してみたい」「他サークルの学生と知り合いたい」という方にこそ来ていただきたい会です。 登壇企業 株式会社ディー・エヌ・エー 株式会社ギフティ Sansan株式会社 各社の登壇者・LTタイトルは決まり次第追記します。 こんな方におすすめ サークルでチーム開発をしていて、現場との違いを知りたい…"
     },
     {
       "title": "AIを外に連れ出そうの会",
@@ -242,6 +234,14 @@
       "description": "🎪 イベント概要 SaaSを提供する企業には、顧客ごとに形式の異なる「セキュリティチェックシート」への回答依頼が日々届きます。 過去の回答や社内規程を探し、担当者に確認し、設問ごとに回答を書く。 この作業は、件数が増えるほどセキュリティ担当者の大きな負担になっていませんか？ 回答作業を効率化できる有償サービスもありますが、 顧客によっては「業務の再委託（当社からさらに外部へ委託する行為）」を認めていない場合があります。 カオナビでは、そうした顧客にも対応できるよう、外部サービスに頼らず、AIによる自動回答の仕組みを自前で組みました。 本イベントでは、その構成、ナレッジの整え方、人が確認する範囲の決め方、運用ルールまで、うまくいったこと・いかなかったことを含めて赤裸々にお話しします。 「外部に任せずに、自社の手で回す」…"
     },
     {
+      "title": "【残り3枠】AI駆動開発忘年会2026 事業会社が登壇 in 1年の総まとめ",
+      "event_url": "https://creator-square.connpass.com/event/408933/",
+      "started_at": "2026/12/16 19:00",
+      "place": "東京都",
+      "catch": "2026年のAI駆動開発・FDEを総まとめ",
+      "description": "⭐ AI駆動開発忘年会 AI駆動開発の最新動向やFDEについて1日でトレンドをキャッチアップ AI駆動開発が「当たり前」となった今、私たちはツールの使いこなしから、AIとどう「共存」し、FDE（AIを活用するエンジニア、あるいはAI駆動開発を前提としたエンジニアリングのあり方）として新しい価値を創造するかという、より高度なフェーズに足を踏み入れています。 Claude CodeやCodexといったツールを使いこなす段階は過ぎ、今私たちが直面しているのは、 「AI駆動開発の最新動向を総まとめ」 しつつ、 「自律型エージェントをどうワークフローに組み込むか」「AIが生成するコードの品質とアーキテクチャをどう担保するか」 という、より実践的で本質的な問いです。 本イベントでは、単なるツールの紹介に留まらず、この1年で蓄積された…"
+    },
+    {
       "title": "第43回オープンエッジデバイス研究会",
       "event_url": "https://openedgedevice.connpass.com/event/413469/",
       "started_at": "2026/12/16 19:00",
@@ -266,14 +266,6 @@
       "description": "Ops な皆さん、こんにちは！ 今年もこの季節がやってまいりました。Ops-JAWS 恒例 12月の回です。 AWS SA の方をお招きし、2026年 Ops 系アップデートを紹介していただきます。 Q&A の時間も設けますので、気になることや使ってみたいサービスについて語り合いましょう。 また、これも恒例ですが、Ops-JAWS 運営 LT を行います。 re:Invent 参加情報や運営メンバーが特に注目している技術を熱く楽しく語ります。ご期待ください。 お知らせ、注意事項 現地参加の方々へ 会場の規約により、現地参加される方は本名と連絡がつく E メールアドレスを申込時に必ず登録ください。 登録していただいた本名と E メールアドレスは入館申請に利用します。それ以外の用途には使用しません。 LT大会の様子はライブ配信し、後日アーカイブ配信します。…"
     },
     {
-      "title": "【最前線を学ぶ】AI駆動開発忘年会2026 事業会社が登壇",
-      "event_url": "https://creator-square.connpass.com/event/408933/",
-      "started_at": "2026/12/16 19:00",
-      "place": "東京都",
-      "catch": "2026年のAI駆動開発・FDEを総まとめ",
-      "description": "⭐ AI駆動開発忘年会 AI駆動開発の最新動向やFDEについて1日でトレンドをキャッチアップ AI駆動開発が「当たり前」となった今、私たちはツールの使いこなしから、AIとどう「共存」し、FDE（AIを活用するエンジニア、あるいはAI駆動開発を前提としたエンジニアリングのあり方）として新しい価値を創造するかという、より高度なフェーズに足を踏み入れています。 Claude CodeやCodexといったツールを使いこなす段階は過ぎ、今私たちが直面しているのは、 「AI駆動開発の最新動向を総まとめ」 しつつ、 「自律型エージェントをどうワークフローに組み込むか」「AIが生成するコードの品質とアーキテクチャをどう担保するか」 という、より実践的で本質的な問いです。 本イベントでは、単なるツールの紹介に留まらず、この1年で蓄積された…"
-    },
-    {
       "title": "IVRy Tech Jam: IVRyエンジニア大忘年会 2026",
       "event_url": "https://ivry.connpass.com/event/409805/",
       "started_at": "2026/12/16 19:30",
@@ -290,6 +282,22 @@
       "description": "プレゼント交換会 今年も終わりという事で、いつもとは少し異なったタイムテーブルとなっています。 当日参加する際に、参加者のみなさまにプレゼントを持ち寄っていただき、全員参加によるプレゼント交換タイムなどを企画しております！ ※ プレゼントは1,500円くらいを目安にしてもらえればと思います。 ※ 当日プレゼントの準備が難しい方は、プレゼント費用を参加費にプラスさせていただきます。 (1,000円 ~ 1,500円を予定しています) PHP勉強会について PHP勉強会@東京を 12/16(水) に開催します。 PHP勉強会@東京はPHPで開発を行うエンジニアを対象とした勉強会です。 勉強会開始時に乾杯し、LT形式での発表を行います。 飲食をしながら楽しむ形式の勉強会です！ 入館方法 ビルに入館して直接16階にお越しください。 20時以降は正面玄関が施錠されます。…"
     },
     {
+      "title": "練馬.any #2",
+      "event_url": "https://narima-waiwai.connpass.com/event/415016/",
+      "started_at": "2026/12/16 19:30",
+      "place": "東京都",
+      "catch": "",
+      "description": "⭐ イベント概要 練馬周辺に住む・働く人たちが、気軽に集まって学びや交流を楽しむコミュニティ「練馬.any」のLT会を開催します！ 技術スタック、職種、経験年数、住んでいる場所などは問いません。 最近学んだ技術、仕事での経験、個人開発、趣味の話など、テーマはなんでもOK！ LTを聞いて新しい発見をしたり、普段なかなか出会えない人と話したり、ゆるく楽しく交流できる場を目指しています。 初参加・初登壇の方も大歓迎です！ 🎯 こんな方におすすめ 練馬やその周辺に住んでいる・働いている方 エンジニア、デザイナー、PdMなどIT・Web業界に関わる方 技術や仕事、趣味について気軽に話したい方 近所で勉強仲間やコミュニティを見つけたい方 LTに初挑戦してみたい方 練馬には縁がないけど、なんとなく興味がある方 ※ 練馬在住・在勤でなくても、どなたでもご参加いただけます！ ⌛ タイムテーブル 時間…"
+    },
+    {
+      "title": "【飛び入り歓迎】千住.dev #22 –足立区にゆかりのあるエンジニアの交流会",
+      "event_url": "https://senju.connpass.com/event/415010/",
+      "started_at": "2026/12/16 19:30",
+      "place": "東京都",
+      "catch": "北千住界隈の技術コミュニティ",
+      "description": "概要 「千住.dev」は、北千住を拠点にエンジニアが集まり、自由に開発・勉強・交流ができるコミュニティです。 初心者・経験者を問わず、各自が好きな技術に取り組みながら、ゆるくつながることを目的としています。 わいわいと作業をしてもOK、雑談しながら情報交換するもOK！ 普段の仕事とは別の技術を試したり、積読していた本を読んだり、新しいツールを触ってみたり……気軽に参加してください！ 例）Claude Code、Copilot Agent、GPT画像(ロゴ)生成、Raspberry Pi Pico、量子コンピュータ、アプリ制作、Ruby on Rais、Udemy、Reactなど。 こんな方におすすめ 北千住周辺でエンジニア仲間を見つけたい もくもく作業をしながら、技術的な雑談をしたい Ruby、Rails、TypeScript、フロントエンド、モバイル、AI、どんな技術でもOK…"
+    },
+    {
       "title": "いつか登壇したいを叶えるためのLT会！ #3 〜今年最後の挑戦！〜",
       "event_url": "https://alleeks.connpass.com/event/411311/",
       "started_at": "2026/12/16 19:30",
@@ -304,6 +312,14 @@
       "place": "東京都",
       "catch": "最近のAI駆動開発事情",
       "description": "こんな悩みありませんか？🤔 「毎日新しいAIツールが出てきて、何を使えばいいかわからない...」 「フリーランスで孤独に戦ってるけど、AIの波に一人で対応するのキツい...」 「AIを使いこなしてる人と差をつけられてる気がする...」 その悩み、コミュニティのみんなでシェアして一緒にAIと仲良くなりましょう！✨ 何をする勉強会？ 📚 Next AI Synergyは、AI技術を活用したクリエイティブワークと開発手法を共に学び、実践するコミュニティです。 月1回の定期開催（オフライン＋オンライン配信） ミドル〜シニアレベルのエンジニア・デザイナーが対象 実践的なAI活用スキルの共有と習得が目的 ネットワーキングを通じた協業機会の創出 今までの様子はyoutubeで配信中です🎥 https://www.youtube.com/@next-freelance/videos…"
+    },
+    {
+      "title": "デザイン好きあつまれ！学びのプレゼント交換会 - SOLA vol.3",
+      "event_url": "https://sun.connpass.com/event/412168/",
+      "started_at": "2026/12/16 19:30",
+      "place": "東京都",
+      "catch": "〜あなたの学び、贈り合わNight!〜",
+      "description": "Sun Asteriskの勉強会コミュニティ 「SOLA（Sun* Open Learning Arena）」 3回目のイベントを開催します！ SOLAは、デザイン・エンジニアリング・プロダクトづくりに関わる人たちが、職種や会社を越えて学び合うためのオープンな学習コミュニティです。 vol.3のテーマは、 「デザイン好きあつまれ！学びのプレゼント交換会 〜あなたの学び、贈り合わNight!〜」 です！ 今回も 対面（Sun* オフィス） で開催します。 なにをやるの？ 本イベントは、 ライトニングトークで学びを贈る「登壇者（贈り手）」 と、 ライトニングトークから学びを受け取って一緒に語り合う「一般参加者（受け取り手）」 の双方が集まり、全員で学びを深め合う対話型イベントです。…"
     },
     {
       "title": "MIXI DESIGN TABLE",
@@ -376,6 +392,14 @@
       "place": "東京都",
       "catch": "第3回 Japan MCP Business Community（JMBC）",
       "description": "MCPは「使う側」で、どう広がっているのか？ 第1回・第2回の JMBC では、kintone・Salesforce、そして会計・ERP の SaaS を 提供する側 の方々に、MCP で何ができるようになったのかを語っていただきました。 第3回は視点を変えて、 実際に業務でAI とMCP を使い、社内に広げている「使う側」の3名 にご登壇いただきます。 どんな業務から使い始めたのか AI にどこまで権限を渡し、どう統制しているのか 現場の要望をどう受け止め、どう定着させたのか うまくいかなかったこと、使われなかったこと 製品の機能紹介ではなく、 現場・情シス・事業部門の立場から見た「組織展開のリアル」 を持ち帰っていただける回です。 こんな方に来てほしい 自社で MCP / AI エージェントの業務活用を進めたい、情報システム部門・DX 推進担当の方…"
+    },
+    {
+      "title": "法人のステーブルコイン決済の実務｜フィンテック養成コミュニティ #69",
+      "event_url": "https://fintech-engineer.connpass.com/event/410296/",
+      "started_at": "2026/12/17 19:00",
+      "place": "東京都",
+      "catch": "制度・ウォレット・会計から、企業の導入と運用を考える",
+      "description": "ステーブルコインを、企業の決済にどう取り入れるか？ 制度・ウォレット・会計から、導入と運用を考える ステーブルコインを企業の決済に取り入れるとき、送金の仕組みだけでなく、宛先の確認、社内承認、取引の記録、入金と請求の照合をどう設計すればよいのでしょうか。 第70回は、 佐野史明先生の基調講演 と、 実務の視点を交えたパネルディスカッション を通じて、法人がステーブルコインを利用する際の論点を整理します。参加者の皆さまからの質問も交えながら、制度・ウォレット運用・会計をつなげて考えます。 📍 QUICKでのオフライン開催 本勉強会はオフラインで開催します。オンライン配信はありません。 特別後援・会場提供：株式会社QUICK（KABUTO ONE 2F） 勉強会終了後には、登壇者・参加者の皆さまで交流するネットワーキングを予定しています。 💡 この勉強会で考えること 視点 考えること ⚖️…"
     },
     {
       "title": "Kubernetes Novice Tokyo #43 ハイブリット会",
@@ -472,14 +496,6 @@
       "place": "東京都",
       "catch": "",
       "description": "イベントについて CA.unityとは CA.unityはサイバーエージェントのゲーム・エンタメ事業部が運営するUnityをテーマにした勉強会です。 サイバーエージェントのサービス開発者と社外の開発者を交えて、Unityに関する知見を共有する場となります。 概要 Unityエンジニア、学生向けのオンライン/オフラインのハイブリッドLT勉強会です。 LT発表者は会場で発表を行い、その様子がYouTubeで配信されます。 配信URLはconnpassの参加者用共有欄に記載されるほか、 @ca_ge_tech にて当日共有されます。 CA.unity #12では、ユニティ・テクノロジーズ・ジャパン株式会社・株式会社サイバーエージェントが登壇いたします。 一部登壇はCyberAgent Developers YouTubeチャンネルおよびUnity Learning…"
-    },
-    {
-      "title": "デザイン好きあつまれ！学びのプレゼント交換会 - SOLA vol.3",
-      "event_url": "https://sun.connpass.com/event/412168/",
-      "started_at": "2026/12/18 19:30",
-      "place": "東京都",
-      "catch": "〜あなたの学び、贈り合わNight!〜",
-      "description": "Sun Asteriskの勉強会コミュニティ 「SOLA（Sun* Open Learning Arena）」 3回目のイベントを開催します！ SOLAは、デザイン・エンジニアリング・プロダクトづくりに関わる人たちが、職種や会社を越えて学び合うためのオープンな学習コミュニティです。 vol.3のテーマは、 「デザイン好きあつまれ！学びのプレゼント交換会 〜あなたの学び、贈り合わNight!〜」 です！ 今回も 対面（Sun* オフィス） で開催します。 なにをやるの？ 本イベントは、 ライトニングトークで学びを贈る「登壇者（贈り手）」 と、 ライトニングトークから学びを受け取って一緒に語り合う「一般参加者（受け取り手）」 の双方が集まり、全員で学びを深め合う対話型イベントです。…"
     },
     {
       "title": "第4回 DMBOKよもうぜ",
@@ -617,6 +633,14 @@
       "description": "no me in agile とは？ お酒が苦手な方も大歓迎です。 渋谷アジャイルさんのOST内で爆誕したコミュニティです。no me in agile は、直訳の「私も参加する」という意味と呑み（nomi）、飲め（nome）という時代錯誤なワードを組み合わせたネーミングとなっています。 お酒が好きな方、アルコールは苦手だけど酔っ払いと話すのは好き！何よりアジャイルや技術、組織開発の話をしたい方はぜひご参加ください！ 名前の通り、主催も通常参加者同様に飲み会（勉強会）を純粋に楽しみますので、気配りが欠けることもあるかと思います。あらかじめご容赦ください。 May the Spark of Innovation Ignite Amidst the Toast. 革新の火花が、乾杯の最中に点火せんことを 第24回 インプロを学んで楽しもう…"
     },
     {
+      "title": "もくもく＆LT会＠中野 #14",
+      "event_url": "https://nakano-tech-lounge.connpass.com/event/415001/",
+      "started_at": "2026/12/20 13:00",
+      "place": "東京都",
+      "catch": "",
+      "description": "主催者からのメッセージ 主にWebエンジニア（BtoB / バックエンド多め）の技術スキルを持つエンジニアを中心とした、もくもく&LT会を開催します。 以下のような言語 / プラットフォームに詳しいエンジニアが参加しますが、特に言語やプラットフォームは限定いたしません。 Azure AWS GitHub JavaScript C# ASP.NET Python PowerShell PostgreSQL SQL Server Windows Server 最近は生成AIを利用した開発に関するトピック・LTが多めです。個人でプロダクト開発を行っているエンジニアも多数参加しています。 開催概要 日時：2026/12/20(日) 13:00～18:00（12:45受け付け開始） 場所：東京都中野区中野2丁目30-5 中野アーバンビル Pleasanter Lounge 7F（JR中野駅 南口…"
+    },
+    {
       "title": "【AI駆動開発】AIDDもくもく会（東京） #9 〜AI駆動開発で作業・相談・知見共有〜",
       "event_url": "https://aid.connpass.com/event/414144/",
       "started_at": "2026/12/20 13:00",
@@ -658,11 +682,11 @@
     },
     {
       "title": "Cookingforce",
-      "event_url": "https://connpass.com/event/414500/",
+      "event_url": "https://cookingforce.connpass.com/event/414500/",
       "started_at": "2026/12/21 19:00",
       "place": "東京都",
       "catch": "料理とお酒を楽しむ Salesforce 界隈の交流会",
-      "description": "美味しい料理とお酒を囲んで、Salesforceの話をもっと気軽に。 AI活用も、案件の話も、何気ない雑談も。 今回のテーマは 【イタリアン】 です！ Cookingforce とは？ 食を軸に、Salesforce界隈の仲間が集まり、つながるコミュニティです。 美味しい料理とお酒を囲み、仕事の話も何気ない雑談も楽しみながら、気軽に交流できる場を目指しています。 今後は料理を振る舞う仲間も増やし、食を通じた新しい出会いや交流の輪を広げていく予定です。 食べ専も大歓迎！Salesforce界隈のご友人も誘って、気軽にご参加ください！ ◆料理とお酒を楽しみながら、こんな話も！ 01｜Salesforce × AIの活用について Agentforceの活用や提案の工夫など、他社の取り組みを情報交換。 02｜案件・構築・運用の話 日頃の仕事での工夫や苦労、気になる業界の話題を共有。…"
+      "description": "美味しい料理とお酒を囲んで、Salesforceの話をもっと気軽に。 AI活用も、案件の話も、何気ない雑談も。 今回のテーマは 【イタリアン】 です！ Cookingforce とは？ 食を軸に、Salesforce界隈の仲間が集まり、つながるコミュニティです。 美味しい料理とお酒を囲み、仕事の話も何気ない雑談も楽しみながら、気軽に交流できる場を目指しています。 今後は料理を振る舞う仲間も増やし、食を通じた新しい出会いや交流の輪を広げていく予定です。 食べ専も大歓迎！Salesforce界隈のご友人も誘って、気軽にご参加ください！ ※ お料理は順番にお出しして、20時頃には一通り出揃う予定です。 ◆料理とお酒を楽しみながら、こんな話も！ 01｜Salesforce × AIの活用について Agentforceの活用や提案の工夫など、他社の取り組みを情報交換。 02｜案件・構築・運用の話…"
     },
     {
       "title": "第 13 回 JAZUG for Women【Ignite 2026 Recap】",
@@ -681,12 +705,28 @@
       "description": "今回は Kotlin愛好会 との合同イベントです🙌 株式会社ディー・エヌ・エーさんに場所をお借りし、今年最後の愛好会を忘年会として開催します！参加費は無料です。 ⚠️ Kotlin愛好会の方も、お申し込みはこのページから お願いします。Kotlinの談義は「Kotlin談義枠」からお申し込みください。 📃 イベント概要 今回は、2015年11月に始まり今年で12年目となるSwift愛好会と、Kotlin愛好会の合同会です！言語としてのSwift・Kotlinが好きな方から、iOS・Androidアプリ開発が好きな方まで、幅広い方々が集まります。自分の好きなことをビール片手にワイワイと談義をするイベントです！…"
     },
     {
+      "title": "TSKaigi Mashup #6 × 五反田.ts｜初登壇歓迎！忘年LT会",
+      "event_url": "https://tskaigi.connpass.com/event/414192/",
+      "started_at": "2026/12/21 19:30",
+      "place": "東京都",
+      "catch": "",
+      "description": "TSKaigi Mashup × 五反田.ts｜登壇初心者歓迎！TypeScript 忘年LT会 TSKaigi について TSKaigi は、日本国内の TypeScript コミュニティの活性化を目指し、 2024年より開催されている国内最大級のカンファレンスです。 TSKaigi は「学び、繋がり、“型”を破ろう」というミッションを掲げています。 私たちは、TypeScriptに関わるあらゆるテーマを扱います。 聞くことも学びであり、発表することもまた学びです。 自分の専門にこだわらず、新しいことを積極的に学びましょう。 このコミュニティは、誰でも自由に交流できる場です。 新しい人と知り合い、共に成長しましょう！ TSKaigi Mashup について TSKaigi 2027 が5/21（金）、5/22（土）に開催されます！ https://2027.tskaigi.org/…"
+    },
+    {
       "title": "Outreach Meetup #13",
       "event_url": "https://outreach-meetup.connpass.com/event/413764/",
       "started_at": "2026/12/21 19:30",
       "place": "東京都",
       "catch": "研究発信 / 研究アウトリーチ / 科学コミュニケーション等について、少人数でゆるりと語り合う勉強会",
       "description": "\"Outreach Meetup\"とは？ 学術界における「アウトリーチ」は、研究の内容や成果などを広く社会に向けて分かりやすく発信したり、学術界を越えた対話を生み出す、あるいは協同を推進したりするような役割/活動を指します。 Outreach Meetupは、「アウトリーチ」や「科学コミュニケーション」など研究や科学の発信に関わっている方々で集まり、ワイワイとゆる〜くカジュアルに情報交換を行うイベントです。 前半はLT (ライトニングトーク) 大会！(登壇者募集中！) 話す内容は、研究や科学の発信に関わるテーマなら、なんでもOK。 3~20分ほどであなたのアウトリーチに関わるお話をお聞かせください！…"
+    },
+    {
+      "title": "神楽坂第4ターミナル",
+      "event_url": "https://kagurazaka-terminal.connpass.com/event/414314/",
+      "started_at": "2026/12/21 20:00",
+      "place": "東京都",
+      "catch": "快適なシェルの旅をお楽しみください",
+      "description": "神楽坂第4ターミナル 神楽坂ターミナルの第4回勉強会です。 ターミナル関連ツールについての話をしたい方は是非お越しください。 初心者・ベテラン問わず、ターミナルを使い始めた方、自分の設定を語りたい方、CLI仲間がほしい方、皆様大歓迎です。 開催概要 日時: 2026/12/21 20:00-21:30 場所: 牛込箪笥地域センター 4F 会議室バラB 参加費用: 無料 会場は、都営大江戸線 牛込神楽坂駅 A1出口ほぼ直結です。 ※東京メトロ東西線の神楽坂駅と間違えないようご注意ください。 申し込んだ方は、「参加者への情報」の欄から、ポジションペーパーに記入してください。 内容 第4回のテーマは うちのターミナル見て見て大会 です。 神楽坂第3ターミナルで提示した通り、既存の高性能なターミナルエンジンを使って自分好みのターミナルを作れる時代になりました。 Connpassのページ…"
     },
     {
       "title": "毎週火曜にやってる！プログラミング&ITなんでも勉強部屋（12月第4週）",
@@ -713,6 +753,14 @@
       "description": "このイベントについて 「DeNA × AI Talks」は、AI技術の最前線に触れ、実践的な知見を共有することを目的としたDeNA主催のトークイベントです。 第10回となる今回は、新卒1年目のAIエンジニア4名が登壇します。国際学会の現地で見た研究の最前線と、事業の現場で取り組んできたAI開発の実践、その両方をお届けします。 研究の最前線としては、音声分野の国際会議「Interspeech 2026」と、コンピュータビジョン分野の国際会議「ECCV 2026」の参加レポートを紹介します。会議全体のトレンドに加え、現地で注目した論文、ほかの研究者との交流や議論などを共有する予定です。 事業の現場からは、2つの取り組みを紹介します。…"
     },
     {
+      "title": "TechGALA オンライン感想戦",
+      "event_url": "https://wbccollege.connpass.com/event/414989/",
+      "started_at": "2026/12/22 19:00",
+      "place": "東京都",
+      "catch": "TechGALA Japan 2026: BEYOND Side Event",
+      "description": "3日間のTechGALA、結局、何が残った？ 「一番印象に残ったセッションは？」 「参加して何か考え方が変わった？」 「で、これから何をする？」 TechGALAに現地参加したWBCカレッジのレポーター3人が集まり、3日間の体験を語り合う 「オンライン感想戦」 を開催します。 印象に残ったセッション、新しく知った人や技術、会場で交わした会話、参加前と参加後で変わったこと。 イベントの内容を整理して報告するのではなく、それぞれの視点からTechGALAを振り返る90分です。 トークの様子はオンラインでライブ配信しますが、渋谷のスタジオ（会議室）には観覧席もご用意します。 オンラインで楽しむもよし、公開収録を観に来るもよし。 もちろん、「その話、自分も混ざりたい！」という方の乱入も大歓迎です！ 3秒で分かる、このイベントの要点 TechGALAに現地参加した3人のレポーターによる感想戦…"
+    },
+    {
       "title": "Encraft #27『Ready for review チームを支えるコードレビュー』出版記念",
       "event_url": "https://knowledgework.connpass.com/event/413443/",
       "started_at": "2026/12/22 19:00",
@@ -734,7 +782,7 @@
       "started_at": "2026/12/22 19:15",
       "place": "東京都",
       "catch": "恒例の Ruby 4.1 のリリパです！",
-      "description": "はじめに 前年に続き、 Ruby 4.1 のリリースを祝し、年末恒例のリリースパーティーを開催します !! 今年も STORES とアンドパッドの 2 社で共催します ! そして Matz さんも現地参加されます !! 前回 (Ruby 3.4 ) の様子: #ruby34party 今年もリリパで Ruby のイベント納めをしましょう ! 開催概要 日時: 2026 年 12 月 22 日（火）19:15 ～ （会場受付は 19:00 ～） 場所：ANDPAD STADIUM 東京都港区三田3-5-19 住友不動産東京三田ガーデンタワー 37F ⚠️ 注意事項 入館にあたって QR コードが必要になります。 開催 3 日前を目処にメールで配信します。 connpass の QR コードでは入館できません。 また、 \"【住友不動産 東京三田ガーデンタワー】ご来訪のご案内\"…"
+      "description": "はじめに 前年に続き、 Ruby 4.1 のリリースを祝し、年末恒例のリリースパーティーを開催します !! 今年も STORES とアンドパッドの 2 社で共催します ! そして Matz さんも現地参加されます !! 前回 (Ruby 3.4 ) の様子: #ruby34party 今年もリリパで Ruby のイベント納めをしましょう ! 🆕 オプティム さんから 美味しい \"お米\" をいただけることになりました ! 開催概要 日時: 2026 年 12 月 22 日（火）19:15 ～ （会場受付は 19:00 ～） 場所：ANDPAD STADIUM 東京都港区三田3-5-19 住友不動産東京三田ガーデンタワー 37F ⚠️ 注意事項 入館にあたって QR コードが必要になります。 開催 3 日前を目処にメールで配信します。 connpass の QR コードでは入館できません。…"
     },
     {
       "title": "エンジニアのしくじり忘年会 from テックキャリアFM“辻”の間",
@@ -743,6 +791,14 @@
       "place": "東京都",
       "catch": "AI課金・AIコードの事故・本番障害…今年のやらかしを寿司と一緒に水に流そう",
       "description": "このイベントについて 「AIに任せてたら、気づけば課金が溶けていた」 「AIが書いたコードをノールックでマージして、本番で青ざめた」 「金曜の夕方にデプロイして、週末ごと消えた」 ……心当たり、ありませんか？ AIのおかげで開発は爆速になりました。 でもそのぶん、エンジニアの「やらかし」も規模とスピードがしっかりアップデートされた一年でした。 この忘年会は、そんな今年いちばん忘れたいしくじりを寿司とお酒で供養する会です。 笑って水に流して、身軽に年を越しましょう。 ▼ ゆるいルール ―――――――――――――――― ◆ 登壇もLTもありません ◆ 語りたい人は思う存分語ってOK ◆ 聞きたい人は寿司をつまみながら「わかる〜」とうなずくだけでOK 他人の修羅場は最高の教材です。 誰かの地獄話が来年のあなたを救ってくれるかもしれません。 ――――――――――――――――…"
+    },
+    {
+      "title": "フロントエンド忘年会2026 ~推しセッション語り会~",
+      "event_url": "https://vivion.connpass.com/event/414888/",
+      "started_at": "2026/12/23 19:00",
+      "place": "東京都",
+      "catch": "",
+      "description": "概要 今年参加したカンファレンスの「このセッション、よかった！」を持ち寄る、フロントエンドエンジニアの交流会です。 LTやグループトークを通して、印象に残った話や学びを共有しながら、ゆるく交流しましょう！🤝 Vue Fes Japan 2026、JSConf JP、フロントエンドカンファレンス東京など、どのカンファレンスの話でもOKです。 参加した人：推しセッションの感想や、持ち帰りたいことを話しましょう 参加できなかった人：気になっていたセッションの話を聞いてみましょう みなさん：フロントエンドに関わる人と知り合うきっかけに！ 聞くだけでもOK。カンファレンスに行っていなくても、お気軽にご参加ください！ 開催概要 日時：2026年12月23日（水）19:00〜20:45（受付開始 18:45） 会場：viviON オフィス イベントスペース 住所：東京都千代田区神田練塀町300…"
     },
     {
       "title": "Growth Builders Hub #2 超re:Cap LT大会 AWS・Microsoft！",
@@ -783,6 +839,14 @@
       "place": "東京都",
       "catch": "",
       "description": "📝イベント概要 2026年も残りわずか！今年のAI活用、皆さんの現場ではどうでしたか？ 「AIに任せたら楽になった！」という成功もあれば、 「逆に仕事が増えてしまって大変になった…」という失敗もあったのではないでしょうか。 今回は2026年AI活用の総括として、皆さんの成功も失敗も持ち寄って、 「僕はこれを試した」「私のチームはここでつまずいた」など、等身大の試行錯誤を聞かせてください🐬 LT後は恒例の懇親会も開催！裏話や悩みをざっくばらんに語り合いながら、2026年を締めくくりましょう🍻 🧑‍💻こんな方におすすめ AIを導入したものの、思うように活用が進まず悩んでいる方 他のチームのAI活用について、成功だけでなく失敗や試行錯誤も聞いてみたい方 AI活用と開発生産性向上に向けて、来年の取り組みのヒントを探している方…"
+    },
+    {
+      "title": "ウェブ・ソーシャルメディア論文読み会 オフラインイベント＠DeNA 渋谷オフィス",
+      "event_url": "https://connpass.com/event/414960/",
+      "started_at": "2026/12/24 18:00",
+      "place": "東京都",
+      "catch": "計算社会科学　産学連携ミートアップ",
+      "description": "イベント概要 「ウェブ・ソーシャルメディア論文読み会 オフラインイベント @ DeNA 渋谷オフィス」 を開催！ 毎月開催されている計算社会科学系の最新論文の読み合わせ会「 ウェブ・ソーシャルメディア論文読み会 」の年次まとめの会をこちらで開催させていただきます。この論文読み会は、ウェブ・ソーシャルメディア関連の計算社会科学分野に関して、重要な論文や話題性のある論文を読むことで、この分野への理解を深めることを目的としています。 通常オンラインで実施されているこの会を、今回は弊社DeNAの渋谷オフィスにてオフライン開催いたします。これまで論文読み会にご参加いただいたことがない方のご参加も可能となっておりますので、奮ってご参加ください。 オンライン・オフライン ハイブリッド開催 本イベントはオンラインとオフラインのハイブリッド形式で進めます。 * オフライン参加の方…"
     },
     {
       "title": "CoderDojo日本橋 #１５",
