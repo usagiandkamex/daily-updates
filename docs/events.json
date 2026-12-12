@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T09:33:21Z",
+  "generated_at": "2026-12-12T09:59:44Z",
   "events": [
     {
       "title": "[KubeCon 参加レポート] 「KubeCon + CloudNativeCon Japan 2026」イベントレポート：デジタル：日立 - Hitachi Global",
@@ -31,6 +31,14 @@
       "started_at": "2026/10/21 16:00",
       "place": "Mountain View / オンライン",
       "catch": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxNZFRuR211QXRzS3h3Q01TRHNnT2wySzl5V2lKdGdXZVdZZzBVUjdZaGZYeTRNWk5YSDNRZFVra2F1SjVzeGJsRWxsNWRxRjNmdmxCcDc2cndvUDdXb3FEQ2JyYXdKeGpmaU5JOUNxZ2",
+      "vendor_event": true
+    },
+    {
+      "title": "[GitHub Universe 参加レポート] 月間70億件超のコミットを、GitHubは新しいGitアーキテクチャで支える──Copilot Fusionなど新機能も発表【GitHub Universe 2026】 (1/3)|DeveloperZine - CodeZine",
+      "event_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1uS0hDa2pIdFhFSUNwek5HOHJXLWQtYW9ieVNwSl9oeFlWc0xydHkxT3VPVmh5QjRBZmYzN08xNXoxYUZTM3FHY2c1ODROSlh0dGc?oc=5",
+      "started_at": "2026/10/29 16:00",
+      "place": "San Francisco / オンライン",
+      "catch": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE1uS0hDa2pIdFhFSUNwek5HOHJXLWQtYW9ieVNwSl9oeFlWc0xydHkxT3VPVmh5QjRBZmYzN08xNXoxYUZTM3FHY2c1ODROSlh0dGc?oc=5\" target=\"_blank\">月間70億件超のコミットを、Gi",
       "vendor_event": true
     },
     {
@@ -87,22 +95,6 @@
       "started_at": "2026/11/19 17:00",
       "place": "Chicago / オンライン",
       "catch": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE0zcEw3cFBFUlh4QTZXN19relZXQzZlTk96Ym16RXVzd0lwRGFFRm1TTFRKeFNjS2tGbl80QmxsV3pSLWZMNVFkeG5CUmJPSExkeHdzRGlYWFdWa1BLbmNWdjBFRlZTZ0pQcHpSZUZud1",
-      "vendor_event": true
-    },
-    {
-      "title": "[Microsoft Ignite 参加レポート] Windowsの脆弱性修正、1カ月で前年1年分超 Ignite 2026で見えた「守り」の新しい形：ITニュースピックアップ - ITmedia",
-      "event_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5NaXh3ZVh0MzFZR1ZRYjJlOUYwQVliX19wdlg5akhxQTM1eEIxS1MycmhnVkIyS3lycXVwemlPVkdEdmtERzRwLThIVDRRLXBxMXNsSUFnQ0drbFhmZUFDM29SOWl5Y1ExZnNpRTY0ZGdsUFBl?oc=5",
-      "started_at": "2026/11/19 17:00",
-      "place": "Chicago / オンライン",
-      "catch": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE5NaXh3ZVh0MzFZR1ZRYjJlOUYwQVliX19wdlg5akhxQTM1eEIxS1MycmhnVkIyS3lycXVwemlPVkdEdmtERzRwLThIVDRRLXBxMXNsSUFnQ0drbFhmZUFDM29SOWl5Y1ExZnNpRTY0ZG",
-      "vendor_event": true
-    },
-    {
-      "title": "[GitHub Universe 参加レポート] 「エージェントにプロダクトへの思いは引き継げない」GitHubのプロダクト・CTO・アドボカシー責任者に聞く、エージェント時代の開発 (1/3)|DeveloperZine - CodeZine",
-      "event_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5KajB2c0dSM1dLM21STll4YTlQczVibTNaQ1Myb0hNMXVPYldVSUlTblpuYm9oUTFORmhSVHA5MjB6OGtBUTJ3bGNDOE5CTEQ5bUE?oc=5",
-      "started_at": "2026/11/19 17:00",
-      "place": "San Francisco / オンライン",
-      "catch": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE5KajB2c0dSM1dLM21STll4YTlQczVibTNaQ1Myb0hNMXVPYldVSUlTblpuYm9oUTFORmhSVHA5MjB6OGtBUTJ3bGNDOE5CTEQ5bUE?oc=5\" target=\"_blank\">「エージェントにプロダクトへの思",
       "vendor_event": true
     },
     {
@@ -224,22 +216,6 @@
       "place": "Mountain View / オンライン",
       "catch": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTFBiVTVZZE1tNFlKUlFqNHVtMXdNOXVSc3RrUm9jM0tVSFpEWDJRMmtOWnU4NHJ5alV2eEhydVRVQ1Y3Y1R5LUpWYUFaT0tQbjFMTEdDSlRNYXgzMnpzN3FGSVQzQy1Fdw?oc=5\" targe",
       "vendor_event": true
-    },
-    {
-      "title": "秋葉原 もくもく会 & ごくごく会",
-      "event_url": "https://fffff.connpass.com/event/415639/",
-      "started_at": "2026/12/18 19:00",
-      "place": "東京都",
-      "catch": "すこしもくもく会したあとに飲みながら作業する会です",
-      "description": "概要 テーマ自由なオフラインもくもく会 & ごくごく会です。 秋葉原のコワーキングスペース FFFFF Cafe （ https://fffff-cafe.com/ ） に集まり、各々やりたいことを作業する会です。 作業内容は勉強、読書、開発、雑談なんでもOK！ どなたでも参加可能です。 お酒が好きな人が集まり、勉強会をします。 １時間ほど集中（もくもく会）したあと、お酒飲みながら（ごくごく会）交流して作業します。 Vol. 13 こんな人におすすめ 同じ時間帯に作業する仲間がほしい ITやデザイン、ものづくりなど好きなことに没頭したい 他の参加者とゆるく交流したい お酒が飲みたい 作業内容の例 プログラミングや勉強 読書や執筆 資格の勉強やポートフォリオ作成 趣味の作業や副業 学習コンテンツの視聴や課題 持ち帰ってきた仕事…"
-    },
-    {
-      "title": "(AgileJapan連動企画) ゴールを設定するワークショップ　※初心者向け",
-      "event_url": "https://nissay-it.connpass.com/event/412671/",
-      "started_at": "2026/12/18 19:00",
-      "place": "東京都",
-      "catch": "「スプリントゴール」や「我々は何故ここにいるのか」等のゴールを設定を体感するワークショップとなります",
-      "description": "(AgileJapan連動企画) ゴールを設定するワークショップ AIで開発が速くなる今、皆さんはどのようにゴールを設定していますか？ スプリントが短期化する中、私たちは1日単位でゴールを設定し、チームで目指す方向を合わせながら開発を進めています。 今回のワークショップでは、私たちの実践を紹介するとともに、チーム全員でゴールを作るプロセスを実際に体験していただきます。 こんな方におすすめ スプリントゴールの設定に悩んでいる方 チームで目指すゴールを共有し、同じ方向を向いて進みたい方 AIで開発が高速化する中、ゴール設定のあり方を考えたい方 ゴール設定の具体的な方法を学び、実践してみたい方 ※特に必要な前提知識等ありません。ゴール設定自体はAgile以外にも使えるスキルですので、Agileの実施経験も不要です。 参考スライド…"
     },
     {
       "title": "新卒N年目の勉強会&交流会！ 〜あなたのちょっとした挑戦〜",
@@ -617,6 +593,14 @@
       "description": "神楽坂第4ターミナル 神楽坂ターミナルの第4回勉強会です。 ターミナル関連ツールについての話をしたい方は是非お越しください。 初心者・ベテラン問わず、ターミナルを使い始めた方、自分の設定を語りたい方、CLI仲間がほしい方、皆様大歓迎です。 開催概要 日時: 2026/12/21 20:00-21:30 場所: 牛込箪笥地域センター 4F 会議室バラB 参加費用: 無料 会場は、都営大江戸線 牛込神楽坂駅 A1出口ほぼ直結です。 ※東京メトロ東西線の神楽坂駅と間違えないようご注意ください。 申し込んだ方は、「参加者への情報」の欄から、ポジションペーパーに記入してください。 内容 第4回のテーマは うちのターミナル見て見て大会 です。 神楽坂第3ターミナルで提示した通り、既存の高性能なターミナルエンジンを使って自分好みのターミナルを作れる時代になりました。 Connpassのページ…"
     },
     {
+      "title": "人生設計與AI時代生存策略｜AI工作坊 in 上野（706東京空房子）",
+      "event_url": "https://connpass.com/event/416009/",
+      "started_at": "2026/12/22 19:00",
+      "place": "東京都",
+      "catch": "",
+      "description": "AI時代の生存戦略と人生設計を考えるワークショップです。中文で開催します。 AI 工作坊｜2027・好玩靈魂會重逢 系列活動 AI 擁有怎麼做，你擁有為什麼 年末年始期間，706東京社群舉辦一系列空房子活動。12/22 星期二晚上，我在上野辦一場，主題是人生設計和AI時代生存策略。 工作坊內容 主講人｜Simba 古月星海，Shibuya Press 創辦人，全球最大專業社交平台 LinkedIn Learning 講師 任務解剖：分清哪些交給 AI，哪些留在自己手上 判斷力升層：從執行者走向架構設計與品質裁決 人生小實驗：用低成本的實驗，驗證下一步方向 90 天行動計畫：把生存策略排成可以執行的每一步 活動時間：2026 年 12 月 22 日（二）19:00–21:00（東京時間） 地點：Moon Gallery & Studio 月画廊，東京都台東區北上野 2-3-13…"
+    },
+    {
       "title": "毎週火曜にやってる！プログラミング&ITなんでも勉強部屋（12月第4週）",
       "event_url": "https://hfs.connpass.com/event/411238/",
       "started_at": "2026/12/22 19:00",
@@ -799,6 +783,14 @@
       "place": "東京都",
       "catch": "リア充よりも充実した夜にしよう",
       "description": "🎄 クリぼっち Meetup 2026 恋人はいないが、技術はある。 クリスマスに一人のエンジニア諸君、集合！！！ 今年もやってきました、クリスマスシーズン。 街はイルミネーションに包まれ、カップルたちが幸せそうに歩くクリスマスイブ。 そんな日に、我々エンジニアは一体何をしているのでしょうか。 コードを書いている？ GitHubの草を生やしている？ 今年最後の個人開発に励んでいる？ それとも、クリスマスイブに本番デプロイしている？ だったら、みんなで集まって技術の話をすればいいじゃないか！！！ ということで、2026年12月24日、東京でエンジニア向け技術交流イベント「クリぼっち Meetup 2026」を開催します！ 今年作ったもの、取り組んだ技術、OSS活動、開発中のプロダクト、今年一番の技術的失敗。…"
+    },
+    {
+      "title": "Restore Credentialsワークショップ",
+      "event_url": "https://japan-android-group.connpass.com/event/415704/",
+      "started_at": "2026/12/24 18:30",
+      "place": "東京都",
+      "catch": "〜ゼロタップでのログイン復元対応、27年4月に間に合いますか〜",
+      "description": "Restore Credentials ワークショップ （オフライン限定） Androidだけでは終わらない！ゼロタップサインイン移行の実装・認証基盤・セキュリティを考える 2027年4月、対応は間に合いますか？ Androidの機種変更時に、ユーザーのログイン状態を自動的に復元する「Zero-Tap Sign-In（ゼロタップサインイン）」。 Google Playでは、2027年4月から対象アプリに対してゼロタップでのログイン状態の復元が求められます。 その実現手段として提供されているのが、AndroidのCredential Managerが提供する Restore Credentials API です。 しかし、これは単にAndroidアプリにAPIを追加すれば終わる話ではありません。 Androidアプリ： 復元キーの作成・取得・削除、バックグラウンドでの復元 認証サーバ：…"
     },
     {
       "title": "【テーマ自由】もくもく会【秋葉原】【クリスマスイヴ】",
