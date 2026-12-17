@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T00:43:02Z",
+  "generated_at": "2026-12-17T22:39:01Z",
   "events": [
     {
       "title": "[KubeCon 参加レポート] 「KubeCon + CloudNativeCon Japan 2026」イベントレポート：デジタル：日立 - Hitachi Global",
@@ -18,27 +18,19 @@
       "vendor_event": true
     },
     {
+      "title": "[GitHub Universe 参加レポート] 月間70億件超のコミットを、GitHubは新しいGitアーキテクチャで支える──Copilot Fusionなど新機能も発表【GitHub Universe 2026】 (1/3)|DeveloperZine - CodeZine",
+      "event_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1uS0hDa2pIdFhFSUNwek5HOHJXLWQtYW9ieVNwSl9oeFlWc0xydHkxT3VPVmh5QjRBZmYzN08xNXoxYUZTM3FHY2c1ODROSlh0dGc?oc=5",
+      "started_at": "2026/10/29 16:00",
+      "place": "San Francisco / オンライン",
+      "catch": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE1uS0hDa2pIdFhFSUNwek5HOHJXLWQtYW9ieVNwSl9oeFlWc0xydHkxT3VPVmh5QjRBZmYzN08xNXoxYUZTM3FHY2c1ODROSlh0dGc?oc=5\" target=\"_blank\">月間70億件超のコミットを、Gi",
+      "vendor_event": true
+    },
+    {
       "title": "[GitHub Universe 参加レポート] 【GitHub Universe 2026】AIエージェント急増に伴うGitインフラ全面刷新の舞台裏と、人とAIが対等に協調する開発の未来 - クラウド Watch",
       "event_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5SOXRwZGVSZnBEd0FoMk1TcUZzTXhNVE5LV3NQNEN1d2RPOUptOV9aWFNrQ3E3cFBmdV81OWNDTTFFUlN6RFJQT3hEZTlzUXZRZzZoYmVTM0Rpb2Q1b0tGa0xuYWdqdjg1?oc=5",
       "started_at": "2026/11/05 17:00",
       "place": "San Francisco / オンライン",
       "catch": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE5SOXRwZGVSZnBEd0FoMk1TcUZzTXhNVE5LV3NQNEN1d2RPOUptOV9aWFNrQ3E3cFBmdV81OWNDTTFFUlN6RFJQT3hEZTlzUXZRZzZoYmVTM0Rpb2Q1b0tGa0xuYWdqdjg1?oc=5\" tar",
-      "vendor_event": true
-    },
-    {
-      "title": "[Open Source Summit Japan] 日立、The Linux Foundationのグローバルイベント「Open Source Summit Japan 2026」において、日本企業最多の11講演に登壇 - PR TIMES",
-      "event_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAyUm1TTGlRejduZGxGRkxnT1JBSkhoLUlVYjRuTjBEZ0pUMl9iUGRGblRPMXVpRDFlZ0lIaE4tbk8tYzJmelZjc2R4SXJJYllWTmIwT29kS3NlUUlGNUZfTUlOQmx0MkdENVE?oc=5",
-      "started_at": "2026/11/17 17:00",
-      "place": "東京 / オンライン",
-      "catch": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTFAyUm1TTGlRejduZGxGRkxnT1JBSkhoLUlVYjRuTjBEZ0pUMl9iUGRGblRPMXVpRDFlZ0lIaE4tbk8tYzJmelZjc2R4SXJJYllWTmIwT29kS3NlUUlGNUZfTUlOQmx0MkdENVE?oc=5\" ",
-      "vendor_event": true
-    },
-    {
-      "title": "[Microsoft Ignite] 米マイクロソフト（MSFT.US）の「Ignite」カンファレンスが本日開幕しました。Copilotの収益化とAI演算能力への投資回収が焦点となり、企業向けAIの好循環が実現するかどうかが注目されます。 - Moomoo",
-      "event_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNWpGZTlfdTlVOEhNYmVVZVVCNzlDTTN6bUFudkVGRC1aeGx1NkRwLTExeXZEOE9Tb0pwNVVkNGRYZkZhMjBoTURsOWlwX3ZGOU12bjZTWVA3bnNVYlNXWDVINnFQd2tBdkpfbE9ja0FJYmI0TXhEaWpBeHktbTNuWTlrUjJjNE1xR1RCOC1GVnFwMFE5akRYVlRzWGt2Z0l5UkEzT3ZBQXE2blByc0cweXhORXY?oc=5",
-      "started_at": "2026/11/17 18:42",
-      "place": "Chicago / オンライン",
-      "catch": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxQNWpGZTlfdTlVOEhNYmVVZVVCNzlDTTN6bUFudkVGRC1aeGx1NkRwLTExeXZEOE9Tb0pwNVVkNGRYZkZhMjBoTURsOWlwX3ZGOU12bjZTWVA3bnNVYlNXWDVINnFQd2tBdkpfbE9ja0",
       "vendor_event": true
     },
     {
@@ -82,19 +74,11 @@
       "vendor_event": true
     },
     {
-      "title": "[NVIDIA GTC] ジェンスン・フアン氏は、NvidiaがGTCカンファレンスで新製品を発表するまさにその日に、米国議会で証言する予定です - Informat.ro",
-      "event_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPLVVSN09nYkk4c1Vhb1d4LTFkam1paFFGeU1YZXFPVnVmRTlBOTh5a01RcGE2cmhCUHBaS1RuWC1pZ1REMk0tcTJTVjlxSm9uNThUQjFpV2szNmw5NFFBM1lrMWFUSHJtZFFBY0t4UTJ3U0Q0QlpZaURIM3E3cDNsZkNRa1llZlVoNkJ6VXQzN0stN0NXUHhzV1RKNUszM1Exa1Nwa19TVFM2NEsxeG1Bd3MxQTBnWEI0bURN?oc=5",
-      "started_at": "2026/11/25 15:09",
-      "place": "San Jose / オンライン",
-      "catch": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxPLVVSN09nYkk4c1Vhb1d4LTFkam1paFFGeU1YZXFPVnVmRTlBOTh5a01RcGE2cmhCUHBaS1RuWC1pZ1REMk0tcTJTVjlxSm9uNThUQjFpV2szNmw5NFFBM1lrMWFUSHJtZFFBY0t4UT",
-      "vendor_event": true
-    },
-    {
       "title": "[Open Source Summit Japan] Open Source Summit Japan - 日経クロステック",
-      "event_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxON1oxa25XeWF1T0FvYkh1UGJMVi1rT2Fia1pUTE8yellReFZmbUJyOTJDek0zazlOaWhpUC1FWndoV3pJM0lXWWFnTndjOHA4WDdHdFcxcENFRGtuTThTWGZuM090eTAwMUpEbWphTHI4ZVlnWkZ1Q1JNYWNmQ19wNW4zYnhPNjVQcVJDOE96Z2pfeENnMXhYVzBwNGlOeFN5Q0NhdGhFeDF5RC13WE1lUDRQVmhvQUx4X3lBT1BETTlNbFpMeFVMdjZR?oc=5",
+      "event_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPbXdGT01OeWJSRnRlcng1N3ZzOXh2YWFDN29ka1RxcEtZenZqeGtzUkNTX2NGWktMaHZCb0lXZ1lJekJjaWNENHlNdS1aZjc0X0hkci1rNS1tSW0yekJLNElEamRycHBkQTB1cS1rZFgzYUNFX3FsalpRb3dNM0U5S0d5MGIxdXlPbzEtZnRUWlJ4MlUwWTlVNmFIVjN1TFhHN09HUDNhZmhRUFp3UFRlNmlEcFJzRm90bEtYN0VMcmNKU0N4?oc=5",
       "started_at": "2026/11/25 17:00",
       "place": "東京 / オンライン",
-      "catch": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxON1oxa25XeWF1T0FvYkh1UGJMVi1rT2Fia1pUTE8yellReFZmbUJyOTJDek0zazlOaWhpUC1FWndoV3pJM0lXWWFnTndjOHA4WDdHdFcxcENFRGtuTThTWGZuM090eTAwMUpEbWphTH",
+      "catch": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxPbXdGT01OeWJSRnRlcng1N3ZzOXh2YWFDN29ka1RxcEtZenZqeGtzUkNTX2NGWktMaHZCb0lXZ1lJekJjaWNENHlNdS1aZjc0X0hkci1rNS1tSW0yekJLNElEamRycHBkQTB1cS1rZF",
       "vendor_event": true
     },
     {
@@ -114,14 +98,6 @@
       "vendor_event": true
     },
     {
-      "title": "[AWS re:Invent] 現地リポート AWS re:Invent 2026 - 日経クロステック",
-      "event_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HLVVXTmxtRVVPVEl0SnBoVzdZQUdYTlZNTnpHdmhkTmVvSVFWY21OU01tTnQ1M2RjXzg4T1dyc1V4alh1R0NyOS1CSnBIcVFJSXExQjYzRU5ldS0tNmRF?oc=5",
-      "started_at": "2026/11/30 17:00",
-      "place": "Las Vegas / オンライン",
-      "catch": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HLVVXTmxtRVVPVEl0SnBoVzdZQUdYTlZNTnpHdmhkTmVvSVFWY21OU01tTnQ1M2RjXzg4T1dyc1V4alh1R0NyOS1CSnBIcVFJSXExQjYzRU5ldS0tNmRF?oc=5\" target=\"_blank\"",
-      "vendor_event": true
-    },
-    {
       "title": "[Microsoft Ignite 参加レポート] Windows Server 2028の新機能まとめ、2025から何が変わる？ - マイナビニュース",
       "event_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ib0hOVV9sQ0VWbmppQVVmcVBROWZ1OTJwLUZiTnU2VG1oMUJHZVVlZGVDR0MwbGtybjUtMFpXXzRRalpkTzBLamVMdWxNYmJOc1Z5NlA1M2g4ZDVVemhDbmE2cGZhTzZF?oc=5",
       "started_at": "2026/11/30 17:00",
@@ -138,14 +114,6 @@
       "vendor_event": true
     },
     {
-      "title": "[AWS re:Invent] 【12/14開催・無料ウェビナー】AWS re:Invent 2026 現地レポート！注目の新サービス・最新技術をスペシャリストが解説 - 自治体通信Online",
-      "event_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE44QW9PVUdEajU0eWF2dW9Wa1Qxd2FjMFBvanR2VlB1bEQ1ZDBMaE1mb2VmVDlna1Y4dTZfMTBSNFpmcldYdjZzWmpBa0Y0dDJoUGlYcHN2bkFYVUtNRlZEQkxHbVh6UEFnREQ1NEtsc182Yi1ZeXc?oc=5",
-      "started_at": "2026/12/04 17:00",
-      "place": "Las Vegas / オンライン",
-      "catch": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE44QW9PVUdEajU0eWF2dW9Wa1Qxd2FjMFBvanR2VlB1bEQ1ZDBMaE1mb2VmVDlna1Y4dTZfMTBSNFpmcldYdjZzWmpBa0Y0dDJoUGlYcHN2bkFYVUtNRlZEQkxHbVh6UEFnREQ1NEtsc1",
-      "vendor_event": true
-    },
-    {
       "title": "[AWS re:Invent] Highlanders、世界最大級のクラウド・AIイベント「AWS re:Invent 2026」パネルセッションに登壇 - PR TIMES",
       "event_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE56U3RtRkJyRXBMSnNROTFwQk1lbHhZOWZ3TU5Tal9teGpWZGQ4RlVQU0hqSkJSSWFvN0RkcmZLdWlXWEZxUGxFeG9zX3dvYWZoejRHWThTaG1XZVdEaDhzRnRnUUpSRkowcFE?oc=5",
       "started_at": "2026/12/04 17:00",
@@ -154,11 +122,11 @@
       "vendor_event": true
     },
     {
-      "title": "[Open Source Summit Japan] 「Open Source Summit Japan 2026」が開幕、Zemlin氏が語った「AI活動の現在地と2027年予測」 - クラウド Watch",
-      "event_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9rNmd6R0VoUDB3VHBJaGZiYl9KOERXTC1ocnFNSEM2N0ZyOU1sY1hqdmpnc0NMWV9tSnNnR3RxcGxJYWo4dFZreFJGUGcxNmZla05ZUDZvTS13NWUxMFpzN0lfMS1xU2tt?oc=5",
-      "started_at": "2026/12/08 09:58",
-      "place": "東京 / オンライン",
-      "catch": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE9rNmd6R0VoUDB3VHBJaGZiYl9KOERXTC1ocnFNSEM2N0ZyOU1sY1hqdmpnc0NMWV9tSnNnR3RxcGxJYWo4dFZreFJGUGcxNmZla05ZUDZvTS13NWUxMFpzN0lfMS1xU2tt?oc=5\" tar",
+      "title": "[KubeCon 参加レポート] Linux Foundationの最新レポート、オープンソースが日本の組織にコストの3倍の経済的リターンをもたらしていることを明らかに - Linux Foundation",
+      "event_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOT0VKU1JWcHFrNW42eGoyTF9iMm1JSG1YQTF6MDFRMnZFT0V3VHJYQnBQdFl4RnpBRF9NRHo3VEhiWWtyNjl0LXRhUVlTY0h5ZU5MLWFmNTgtTW1xTWV0TXNWU1dNVGZXT0U3bmFaWm0xR19Ccjd0bkV3bnMxS2hoMkpfMFhzdUVVblRFd1Ixd09zaUxaaERadGFSYWpTaHBtRmNMVUN0M3dwMm02dlFXMUlxZ2o3blNWVG9MVXBENXYzZzhkYjA4MG5JSzZJb2prdklLQWc2UzZGMURVSEU3SNIB8AFBVV95cUxOdkdxSHliS1pYTjBkaTBkZjZURHJXcUZrY2d1RmE1V0g3aXh6aURFVVBZOEd0QW9XTDhaSHc0bW1jd3lsdWZ1YVJZZkU4UTdWb3phclNidXhCMExXbWtybkt0c0JTWl8zYnN0MFVtRTRuazRzVVJtZ3pMMnh6b0RQR3h6aDNtZy1UN2IwR05JLVd5NzllU3FZTzY5aUNOVE1ia0tmN0F0dW9hREp2VU82VVdFdkVhZms5RHFpdVVoYkdwcmU2YW9QVGhqSDNkb0J3MTBfMEdqR2xtM08yWWw1cEk2d2NDODRnRTNDYWxrQzA?oc=5",
+      "started_at": "2026/12/07 17:00",
+      "place": "現地開催 / オンライン",
+      "catch": "<a href=\"https://news.google.com/rss/articles/CBMi4AFBVV95cUxOT0VKU1JWcHFrNW42eGoyTF9iMm1JSG1YQTF6MDFRMnZFT0V3VHJYQnBQdFl4RnpBRF9NRHo3VEhiWWtyNjl0LXRhUVlTY0h5ZU5MLWFmNTgtTW1xTWV0TXNWU1dNVGZXT0U3bmFaWm",
       "vendor_event": true
     },
     {
@@ -170,6 +138,14 @@
       "vendor_event": true
     },
     {
+      "title": "[Open Source Summit Japan] 「Open Source Summit Japan 2026」が開幕、Zemlin氏が語った「AI活動の現在地と2027年予測」 - クラウド Watch",
+      "event_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9rNmd6R0VoUDB3VHBJaGZiYl9KOERXTC1ocnFNSEM2N0ZyOU1sY1hqdmpnc0NMWV9tSnNnR3RxcGxJYWo4dFZreFJGUGcxNmZla05ZUDZvTS13NWUxMFpzN0lfMS1xU2tt?oc=5",
+      "started_at": "2026/12/08 17:00",
+      "place": "東京 / オンライン",
+      "catch": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE9rNmd6R0VoUDB3VHBJaGZiYl9KOERXTC1ocnFNSEM2N0ZyOU1sY1hqdmpnc0NMWV9tSnNnR3RxcGxJYWo4dFZreFJGUGcxNmZla05ZUDZvTS13NWUxMFpzN0lfMS1xU2tt?oc=5\" tar",
+      "vendor_event": true
+    },
+    {
       "title": "[Google I/O 参加レポート] AEOサービス「Answer - ニコニコニュース",
       "event_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBiVTVZZE1tNFlKUlFqNHVtMXdNOXVSc3RrUm9jM0tVSFpEWDJRMmtOWnU4NHJ5alV2eEhydVRVQ1Y3Y1R5LUpWYUFaT0tQbjFMTEdDSlRNYXgzMnpzN3FGSVQzQy1Fdw?oc=5",
       "started_at": "2026/12/10 17:51",
@@ -178,19 +154,27 @@
       "vendor_event": true
     },
     {
-      "title": "[KubeCon 参加レポート] KubeCon Europe 2026からAIを生成するデータのBoM(DBoM)が重要だと訴えるExpansoのCEOにインタビュー - thinkit.co.jp",
-      "event_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1GclJscEJmaDYyVnZPU2dHRVpWaFlucWNNbXFOb2gxSXpBTHVlX1VFN0RIN29CaVphd1ZTZXR5ZEdrUGdiN1hKU3V2RQ?oc=5",
-      "started_at": "2026/12/13 09:16",
-      "place": "現地開催 / オンライン",
-      "catch": "<a href=\"https://news.google.com/rss/articles/CBMiS0FVX3lxTE1GclJscEJmaDYyVnZPU2dHRVpWaFlucWNNbXFOb2gxSXpBTHVlX1VFN0RIN29CaVphd1ZTZXR5ZEdrUGdiN1hKU3V2RQ?oc=5\" target=\"_blank\">KubeCon Europe 2026からAIを生",
+      "title": "[AWS re:Invent] 現地リポート AWS re:Invent 2026 - 日経クロステック",
+      "event_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HLVVXTmxtRVVPVEl0SnBoVzdZQUdYTlZNTnpHdmhkTmVvSVFWY21OU01tTnQ1M2RjXzg4T1dyc1V4alh1R0NyOS1CSnBIcVFJSXExQjYzRU5ldS0tNmRF?oc=5",
+      "started_at": "2026/12/16 16:48",
+      "place": "Las Vegas / オンライン",
+      "catch": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HLVVXTmxtRVVPVEl0SnBoVzdZQUdYTlZNTnpHdmhkTmVvSVFWY21OU01tTnQ1M2RjXzg4T1dyc1V4alh1R0NyOS1CSnBIcVFJSXExQjYzRU5ldS0tNmRF?oc=5\" target=\"_blank\"",
       "vendor_event": true
     },
     {
       "title": "[KubeCon 参加レポート] LFのフェローとドコモイノベーションズのCEO、オープンソースへの貢献を増やすためのアイデアを語る＆写真で見るKubeCon Europe 2026 - ThinkIT",
       "event_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9janJ0WWtWWFBKNlU5SE0zVE1tMmhHaW5uZ19KSTU0d3NJTVdHd2w5bFlnQ3pvYjR2Q1B1bGIzQTh2ZXROazFmRzdsRQ?oc=5",
-      "started_at": "2026/12/13 19:55",
+      "started_at": "2026/12/16 17:14",
       "place": "現地開催 / オンライン",
       "catch": "<a href=\"https://news.google.com/rss/articles/CBMiS0FVX3lxTE9janJ0WWtWWFBKNlU5SE0zVE1tMmhHaW5uZ19KSTU0d3NJTVdHd2w5bFlnQ3pvYjR2Q1B1bGIzQTh2ZXROazFmRzdsRQ?oc=5\" target=\"_blank\">LFのフェローとドコモイノベーションズのCEO、オ",
+      "vendor_event": true
+    },
+    {
+      "title": "[Red Hat Summit] Red Hat、企業向けAI基盤を強化 「Red Hat AI 3.6」投入 - 디지털투데이",
+      "event_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMUFoQUpTR2xSMk5DTDNMOU0xVjh2WS1KR1JSWW9ZSGZNMF9aRTYzazljVXpoUHpHODBPZ2JQSzBmWmpJamlEa0hXbFF4WW9hZk1jTlhNVFFFZVhIdFBoc2VKTzBvQUxmaHpIbk95RGVSdWhvVlNjcW82UWUwS0l1Z1dYN2h4bGtDbU5WQU9TcHBoOEtVMHV6aGVKcHpMOFlETEVrTDdTdDNUT2pnQzNr?oc=5",
+      "started_at": "2026/12/17 14:52",
+      "place": "Boston / オンライン",
+      "catch": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxQMUFoQUpTR2xSMk5DTDNMOU0xVjh2WS1KR1JSWW9ZSGZNMF9aRTYzazljVXpoUHpHODBPZ2JQSzBmWmpJamlEa0hXbFF4WW9hZk1jTlhNVFFFZVhIdFBoc2VKTzBvQUxmaHpIbk95RG",
       "vendor_event": true
     },
     {
@@ -207,7 +191,7 @@
       "started_at": "2026/12/19 10:00",
       "place": "東京都",
       "catch": "",
-      "description": "ようこそ、ドカンと解決下山ソリューションへ。 あなたに任されたのは、新規プロダクトの立ち上げと運用、その全て。 代表の下山氏とともに、プロダクトマーケットフィットを目指します。 今の仕様に沿って、まずは動くものをつくるか。 この先を読んで、変更に備えた設計にするか。 でも、先回りしすぎても時間が足りない。 下山氏「ごめーん、やっぱサブスクのプラン変えた方がよくない！？」 ——そう、下山氏はヒットを生む嗅覚には優れているものの、『猪突猛進型のワンマン経営者』なのだ…。 開催概要 CYCOMPEは、架空のプロダクトの開発を行う中で、未来のニーズを予測する力や問題解決能力を試すコンペティションです。 Go言語でバックエンドを実装し、ビジネスの変化に伴う仕様変更や、ユーザーからのニーズを満たし続ける、ハッカソン形式のイベントです！ ※今回は バックエンド にフォーカスした課題となります。…"
+      "description": "※12/17追記※【お知らせ】オンライン参加枠の受付終了について 当日の参加案内と準備のため、オンライン参加枠は当初の締切を前倒しし、新規受付を終了しました。 すでにオンライン参加枠でお申し込み済みの方は、予定どおりご参加いただけます。 会場参加枠は、引き続きお申し込みいただけます！ ようこそ、ドカンと解決下山ソリューションへ。 あなたに任されたのは、新規プロダクトの立ち上げと運用、その全て。 代表の下山氏とともに、プロダクトマーケットフィットを目指します。 今の仕様に沿って、まずは動くものをつくるか。 この先を読んで、変更に備えた設計にするか。 でも、先回りしすぎても時間が足りない。 下山氏「ごめーん、やっぱサブスクのプラン変えた方がよくない！？」 ——そう、下山氏はヒットを生む嗅覚には優れているものの、『猪突猛進型のワンマン経営者』なのだ…。 開催概要…"
     },
     {
       "title": "クリエイティブ・ゲーム開発もくもく会",
@@ -439,7 +423,7 @@
       "started_at": "2026/12/20 18:00",
       "place": "東京都",
       "catch": "忘年会です",
-      "description": "本イベントは主に東京西部、神奈川西部のエンジニアの交流を目的としたものです。 普段エンジニア交流会は都心部、平日に多くおこなわれており、それらの補完を目指しています。 pmとついている様に、Perlユーザーが多くいますが、話題はPerlに限定されているわけではありません。 エンジニアであれば、お気軽に参加いただければと思います。 忘年会です いつものHachioji.pmではなく、忘年会です。 会場は八王子周辺で、追って決定します。 費用は割り勘です、割り勘が許せない人はいい感じにセルフカウントをお願いします。 LTについて 必ずやっているLTは「今回ありません！」。もう会える事自体がイベントなので、LTとか（したければしてもよいですが！）設定しません！（というか、主催がLT用のPCもっていきたくなさすぎる一心です） 主催からの一言…"
+      "description": "本イベントは主に東京西部、神奈川西部のエンジニアの交流を目的としたものです。 普段エンジニア交流会は都心部、平日に多くおこなわれており、それらの補完を目指しています。 pmとついている様に、Perlユーザーが多くいますが、話題はPerlに限定されているわけではありません。 エンジニアであれば、お気軽に参加いただければと思います。 忘年会です いつものHachioji.pmではなく、忘年会です。 会場は八王子 稲湘です。予約名はイシダです。 地図 食べログ 費用は割り勘です、割り勘が許せない人はいい感じにセルフカウントをお願いします。 LTについて 必ずやっているLTは「今回ありません！」。もう会える事自体がイベントなので、LTとか（したければしてもよいですが！）設定しません！（というか、主催がLT用のPCもっていきたくなさすぎる一心です） 主催からの一言…"
     },
     {
       "title": "After AI Engineering Summit Tokyo 2026 Winter",
@@ -810,14 +794,6 @@
       "description": "赤羽ゆるもく会 #12 忘年もくもく会｜初心者歓迎・作業/勉強/読書OK 2026年最後のゆるもく会です🎍 今年やり残した作業を片付けたり、来年に向けて手を動かしたり、いつも通りゆるく作業しながら一年を締めくくりましょう。 赤羽・北区周辺で「近所でふらっと来れる作業場所」があったらいいなと思い、ゆるいもくもく会を始めました。 土日の昼に集まり、それぞれがやりたい作業や勉強をするシンプルな会です。 エンジニアに限らず、学習・制作・読書など何でもOKです。 「家だと集中できない」 「近所で作業仲間がほしい」 「ゆるく人と繋がれる場所がほしい」 そんな方はぜひ気軽に参加してください。 気軽に参加できるゆるい作業会です☕ 💴 参加費 1000円（会場費・お菓子代込み） 🧑‍💻 この会について 作業ジャンル自由（プログラミング・資格勉強・個人開発・読書など） 初心者歓迎 入退室自由…"
     },
     {
-      "title": "IoTLT アドカレ2026年振り返り忘年会",
-      "event_url": "https://iotlt.connpass.com/event/415776/",
-      "started_at": "2026/12/26 17:00",
-      "place": "東京都",
-      "catch": "アドベントカレンダー振り返り vol142",
-      "description": "イベントの開催に関するお知らせ ※ 新型コロナウイルスの影響を考慮して、基本オンライン配信とします。 また状況次第ではイベントを中止する可能性がございます。今後の状況次第ですが、中止となった場合はイベントページ上や参加者向けのメッセージ送信でお知らせいたします。 業界初?! IoT縛りの勉強会/LT会です！ IoT領域には関連する幅広い知識や技術があります。 また、アイディアやインスピレーションも重要です。 この会は個々が持っている知識や開発していることの情報共有や発信の場になります。 IoTに興味のある、ハードウェア/Webエンジニアの方を中心にどなたでもご参加できます！ 開催前後の交流ためのFBグループもあります！ https://www.facebook.com/groups/IoTLT 情報はこちらで流れてるので是非ご参加下さい！ 今回はラジオ配信がメイン 今年の…"
-    },
-    {
       "title": "【高尾山開催】横浜アジャイル Trail Running Meetup#3・走り納め",
       "event_url": "https://yokohama-agile.connpass.com/event/414040/",
       "started_at": "2026/12/27 08:00",
@@ -832,6 +808,14 @@
       "place": "東京都",
       "catch": "メンターとして参加の方・ご見学も大歓迎です！登録なしでも当日お気軽に覗きに来てください",
       "description": "新型コロナウィルス感染対策につきまして 以下のような基準を設けます。皆様のご協力、ご了承をお願いします。 ご自宅で体温を計測のうえ、もし発熱や体調不良などある場合は参加をご遠慮ください 会場についたら手洗いや手指の消毒やうがいなど予防をお願いします 会場ではマスク着用をお願いします 会場ではソーシャルディスタンスの確保にご協力ください 下記のような状況になった場合、中止する可能性があります。ご了承ください。 会場、あるいは地区からの中止や自粛要請があった場合 主催者やメンターの欠員が多数出た場合 付近の小中学校の学級閉鎖や子ども向け地域活動の中止など、地域としての対策の動きが多く見られた場合 このイベントについて こちら から過去の開催レポートも見ることができます。 CoderDojo赤羽 とは 子どものためのプログラミング道場 です。 CoderDojo は世界的（日本は こちら…"
+    },
+    {
+      "title": "IoTLT アドカレ2026年振り返り忘年会 （※日程変更）",
+      "event_url": "https://iotlt.connpass.com/event/415776/",
+      "started_at": "2026/12/27 17:00",
+      "place": "東京都",
+      "catch": "アドベントカレンダー振り返り vol142",
+      "description": "イベントの開催に関するお知らせ ※ 12/26を予定していましたが、諸事情により12/27に変更になりました。 業界初?! IoT縛りの勉強会/LT会です！ IoT領域には関連する幅広い知識や技術があります。 また、アイディアやインスピレーションも重要です。 この会は個々が持っている知識や開発していることの情報共有や発信の場になります。 IoTに興味のある、ハードウェア/Webエンジニアの方を中心にどなたでもご参加できます！ 開催前後の交流ためのFBグループもあります！ https://www.facebook.com/groups/IoTLT 情報はこちらで流れてるので是非ご参加下さい！ 今回はラジオ配信がメイン 今年の IoTLTアドベントカレンダーを振り返り ながらみんなでおしゃべりする会です。…"
     },
     {
       "title": "【26卒エンジニア】今年どうだった？鍋を囲む忘年会",
