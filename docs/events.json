@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T22:39:01Z",
+  "generated_at": "2026-12-18T22:37:06Z",
   "events": [
     {
       "title": "[KubeCon 参加レポート] 「KubeCon + CloudNativeCon Japan 2026」イベントレポート：デジタル：日立 - Hitachi Global",
@@ -31,22 +31,6 @@
       "started_at": "2026/11/05 17:00",
       "place": "San Francisco / オンライン",
       "catch": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE5SOXRwZGVSZnBEd0FoMk1TcUZzTXhNVE5LV3NQNEN1d2RPOUptOV9aWFNrQ3E3cFBmdV81OWNDTTFFUlN6RFJQT3hEZTlzUXZRZzZoYmVTM0Rpb2Q1b0tGa0xuYWdqdjg1?oc=5\" tar",
-      "vendor_event": true
-    },
-    {
-      "title": "[Microsoft Ignite] MicrosoftがAI戦略を大幅アップデート、Copilotは「仕事の新しいOS」へ。Salesforce連携やGPT-6.2提供も【Ignite 2026速報】 - 窓の杜",
-      "event_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5PSmpjRUZtd0NtSHI5cXpOQktGRXNBMDhTN0lWUDBCN0tQMHl2Q2I4RlNJS2dZejRnTS1uYnpucDlYdGRXanVyVkhESzhyRXN4MjRaa21wc3BCUEppZ1lXZmxZOUtYcF9q?oc=5",
-      "started_at": "2026/11/18 17:00",
-      "place": "Chicago / オンライン",
-      "catch": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE5PSmpjRUZtd0NtSHI5cXpOQktGRXNBMDhTN0lWUDBCN0tQMHl2Q2I4RlNJS2dZejRnTS1uYnpucDlYdGRXanVyVkhESzhyRXN4MjRaa21wc3BCUEppZ1lXZmxZOUtYcF9q?oc=5\" tar",
-      "vendor_event": true
-    },
-    {
-      "title": "[Open Source Summit Japan] 「Open Source Summit Japan 2026」出展と講演のお知らせ【12 月 7 日 ～ 9 日開催】｜お知らせ - サイバートラスト",
-      "event_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB3LVZiTTIwOVlac0lWUEVZV2d3cmxaSE41djRuS3RSUmRpcENMWWNaNDczdVk3YUF6YWpINVh4eEYtOUdDRDl1bE9DcEpaMi03UFdGUUg3SmRlbnd6Z2FpVkhKYnFsRnByaGMyMm9zUnVseEVsMDFtYmtPeFlDZw?oc=5",
-      "started_at": "2026/11/18 17:00",
-      "place": "東京 / オンライン",
-      "catch": "<a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTFB3LVZiTTIwOVlac0lWUEVZV2d3cmxaSE41djRuS3RSUmRpcENMWWNaNDczdVk3YUF6YWpINVh4eEYtOUdDRDl1bE9DcEpaMi03UFdGUUg3SmRlbnd6Z2FpVkhKYnFsRnByaGMyMm9zUn",
       "vendor_event": true
     },
     {
@@ -114,6 +98,14 @@
       "vendor_event": true
     },
     {
+      "title": "[AWS re:Invent] 【12/14開催・無料ウェビナー】AWS re:Invent 2026 現地レポート！注目の新サービス・最新技術をスペシャリストが解説 - 自治体通信Online",
+      "event_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE44QW9PVUdEajU0eWF2dW9Wa1Qxd2FjMFBvanR2VlB1bEQ1ZDBMaE1mb2VmVDlna1Y4dTZfMTBSNFpmcldYdjZzWmpBa0Y0dDJoUGlYcHN2bkFYVUtNRlZEQkxHbVh6UEFnREQ1NEtsc182Yi1ZeXc?oc=5",
+      "started_at": "2026/12/04 17:00",
+      "place": "Las Vegas / オンライン",
+      "catch": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE44QW9PVUdEajU0eWF2dW9Wa1Qxd2FjMFBvanR2VlB1bEQ1ZDBMaE1mb2VmVDlna1Y4dTZfMTBSNFpmcldYdjZzWmpBa0Y0dDJoUGlYcHN2bkFYVUtNRlZEQkxHbVh6UEFnREQ1NEtsc1",
+      "vendor_event": true
+    },
+    {
       "title": "[AWS re:Invent] Highlanders、世界最大級のクラウド・AIイベント「AWS re:Invent 2026」パネルセッションに登壇 - PR TIMES",
       "event_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE56U3RtRkJyRXBMSnNROTFwQk1lbHhZOWZ3TU5Tal9teGpWZGQ4RlVQU0hqSkJSSWFvN0RkcmZLdWlXWEZxUGxFeG9zX3dvYWZoejRHWThTaG1XZVdEaDhzRnRnUUpSRkowcFE?oc=5",
       "started_at": "2026/12/04 17:00",
@@ -127,14 +119,6 @@
       "started_at": "2026/12/07 17:00",
       "place": "現地開催 / オンライン",
       "catch": "<a href=\"https://news.google.com/rss/articles/CBMi4AFBVV95cUxOT0VKU1JWcHFrNW42eGoyTF9iMm1JSG1YQTF6MDFRMnZFT0V3VHJYQnBQdFl4RnpBRF9NRHo3VEhiWWtyNjl0LXRhUVlTY0h5ZU5MLWFmNTgtTW1xTWV0TXNWU1dNVGZXT0U3bmFaWm",
-      "vendor_event": true
-    },
-    {
-      "title": "[KubeCon 参加レポート] FINOS & LF Research調査レポート『2026年金融サービスにおけるオープンソースの現状』を公開 - Linux Foundation",
-      "event_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWnZzcHk4MGVjZkdKVWVLRUE3YTFreHVUSFhHUmFCMnFwTkZ4bTNzd25SRWIxeVl4ZWpYV2d6UWFURDF3UzZlc3JiZ0txNC1PSXZRM09kLXZmQWo1VTVIUGU3a1I1bnZPZUdjdjkxU0U4Wmk2di1HY2s4Wm8zRHlaaDQ4V2lJei03eDVOVDNUZHRONWVrbm1tekhnQnpFLXJHWEJrZ0RBZnBaMjI0aFpZTzF5TVDSAcQBQVVfeXFMTlBFMWMyVGxyVVdaemZsOC1KTkZJUmhKaGRMQXBsbGc0S1l2R3pTcEliaUJCQm1zQnNmOWNmeFNtOXFWQ2RJeDJKbC1LNndSY0k3bGlEZ2tNOVdKZEdxc0Uwal8xZG01QTkzQ3k5b2hDdzJCTHlCU3BTa1lsbTMzZVlxR2VLUFdYa29tM2JkUk9RdEExUFE5YldVVTlON2xTcVJYdEpuSjlmTG16VGp6Ul9aR0JJcHdIZWt3S1lKMjdoNUI2Qg?oc=5",
-      "started_at": "2026/12/08 15:02",
-      "place": "現地開催 / オンライン",
-      "catch": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxPWnZzcHk4MGVjZkdKVWVLRUE3YTFreHVUSFhHUmFCMnFwTkZ4bTNzd25SRWIxeVl4ZWpYV2d6UWFURDF3UzZlc3JiZ0txNC1PSXZRM09kLXZmQWo1VTVIUGU3a1I1bnZPZUdjdjkxU0",
       "vendor_event": true
     },
     {
@@ -154,14 +138,6 @@
       "vendor_event": true
     },
     {
-      "title": "[AWS re:Invent] 現地リポート AWS re:Invent 2026 - 日経クロステック",
-      "event_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HLVVXTmxtRVVPVEl0SnBoVzdZQUdYTlZNTnpHdmhkTmVvSVFWY21OU01tTnQ1M2RjXzg4T1dyc1V4alh1R0NyOS1CSnBIcVFJSXExQjYzRU5ldS0tNmRF?oc=5",
-      "started_at": "2026/12/16 16:48",
-      "place": "Las Vegas / オンライン",
-      "catch": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HLVVXTmxtRVVPVEl0SnBoVzdZQUdYTlZNTnpHdmhkTmVvSVFWY21OU01tTnQ1M2RjXzg4T1dyc1V4alh1R0NyOS1CSnBIcVFJSXExQjYzRU5ldS0tNmRF?oc=5\" target=\"_blank\"",
-      "vendor_event": true
-    },
-    {
       "title": "[KubeCon 参加レポート] LFのフェローとドコモイノベーションズのCEO、オープンソースへの貢献を増やすためのアイデアを語る＆写真で見るKubeCon Europe 2026 - ThinkIT",
       "event_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9janJ0WWtWWFBKNlU5SE0zVE1tMmhHaW5uZ19KSTU0d3NJTVdHd2w5bFlnQ3pvYjR2Q1B1bGIzQTh2ZXROazFmRzdsRQ?oc=5",
       "started_at": "2026/12/16 17:14",
@@ -175,6 +151,22 @@
       "started_at": "2026/12/17 14:52",
       "place": "Boston / オンライン",
       "catch": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxQMUFoQUpTR2xSMk5DTDNMOU0xVjh2WS1KR1JSWW9ZSGZNMF9aRTYzazljVXpoUHpHODBPZ2JQSzBmWmpJamlEa0hXbFF4WW9hZk1jTlhNVFFFZVhIdFBoc2VKTzBvQUxmaHpIbk95RG",
+      "vendor_event": true
+    },
+    {
+      "title": "[AWS re:Invent] 現地リポート AWS re:Invent 2026 - 日経クロステック",
+      "event_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HLVVXTmxtRVVPVEl0SnBoVzdZQUdYTlZNTnpHdmhkTmVvSVFWY21OU01tTnQ1M2RjXzg4T1dyc1V4alh1R0NyOS1CSnBIcVFJSXExQjYzRU5ldS0tNmRF?oc=5",
+      "started_at": "2026/12/18 05:41",
+      "place": "Las Vegas / オンライン",
+      "catch": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HLVVXTmxtRVVPVEl0SnBoVzdZQUdYTlZNTnpHdmhkTmVvSVFWY21OU01tTnQ1M2RjXzg4T1dyc1V4alh1R0NyOS1CSnBIcVFJSXExQjYzRU5ldS0tNmRF?oc=5\" target=\"_blank\"",
+      "vendor_event": true
+    },
+    {
+      "title": "[KubeCon 参加レポート] 写真で見るKubeCon China 2026 - ThinkIT",
+      "event_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE40VzZwWFozb2pZS3Rfd2dBdURPRUxvcVQxYmZ0NmlWUFdaLXlnUllkUmJtMEd6d2NLNFY4UlhaTWhGbV8wNDRSX3BGNA?oc=5",
+      "started_at": "2026/12/18 06:00",
+      "place": "現地開催 / オンライン",
+      "catch": "<a href=\"https://news.google.com/rss/articles/CBMiS0FVX3lxTE40VzZwWFozb2pZS3Rfd2dBdURPRUxvcVQxYmZ0NmlWUFdaLXlnUllkUmJtMEd6d2NLNFY4UlhaTWhGbV8wNDRSX3BGNA?oc=5\" target=\"_blank\">写真で見るKubeCon China 2026</",
       "vendor_event": true
     },
     {
@@ -192,14 +184,6 @@
       "place": "東京都",
       "catch": "",
       "description": "※12/17追記※【お知らせ】オンライン参加枠の受付終了について 当日の参加案内と準備のため、オンライン参加枠は当初の締切を前倒しし、新規受付を終了しました。 すでにオンライン参加枠でお申し込み済みの方は、予定どおりご参加いただけます。 会場参加枠は、引き続きお申し込みいただけます！ ようこそ、ドカンと解決下山ソリューションへ。 あなたに任されたのは、新規プロダクトの立ち上げと運用、その全て。 代表の下山氏とともに、プロダクトマーケットフィットを目指します。 今の仕様に沿って、まずは動くものをつくるか。 この先を読んで、変更に備えた設計にするか。 でも、先回りしすぎても時間が足りない。 下山氏「ごめーん、やっぱサブスクのプラン変えた方がよくない！？」 ——そう、下山氏はヒットを生む嗅覚には優れているものの、『猪突猛進型のワンマン経営者』なのだ…。 開催概要…"
-    },
-    {
-      "title": "クリエイティブ・ゲーム開発もくもく会",
-      "event_url": "https://777chord.connpass.com/event/413980/",
-      "started_at": "2026/12/19 10:00",
-      "place": "東京都",
-      "catch": "ゲーム開発、動画編集、デザインなどクリエイティブに関わる方は誰でも大歓迎！",
-      "description": "🎨クリエイティブもくもく会 「休みの日に作業したいけど、1人だと怠けてしまう！」 「折角やるなら、自分の作品に対して、同業者の意見を聞きたい！」 などなど、クリエイティブに関わる誰もが対象の会です‼️ 日々の作業の続きをしてもよし、新たに作成したいものを作るでもよし、 ポートフォリオや何となく手を動かしたいでもよし！ 日頃なかなか進められないことに着手する時間としてお使いください！ 遅れて参加も、途中退室も自由です！ 📆 開催概要 日時 ： 2026年12月19日（土） 10:00〜19:00 場所 ：【株式会社セブンコード】渋谷区代々木1-5-8 セボン代々木105 料金 ： 無料！ 定員 ： 先着3名（必要とあらば弊社社員に作品についての質問もできます！） 少人数制のため、定員になり次第締め切らせていただきます。 ご参加お待ちしております！ ⏰スケジュール 時間 内容…"
     },
     {
       "title": "【第102回】フリーなITもくもく会＠ギーク",
@@ -407,7 +391,7 @@
       "started_at": "2026/12/20 14:00",
       "place": "東京都",
       "catch": "組立て、動かして、戦わせよう！",
-      "description": "ミニかわロボ 組立体験ワークショップ＆ミニ大会 ミニかわロボを自分で組み立てて動かしながら、ロボットの仕組みを楽しく学べる初心者向けワークショップです。 後半には組み立てたロボでミニ大会（バトル）も実施します！ 組み立てたロボットは、そのままお持ち帰りいただけます。 同じ内容で 12月19日（土）も開催します → 土曜開催のページはこちら ※今回（12/19・12/20）はベータ版（試験的な開催）です。 内容・キット構成・参加費などは今回限りのものであり、次回以降の開催で同じ内容を保証するものではありません。あらかじめご了承ください。 【ミニかわロボとは？】 「どこでも気軽にできる手のひらサイズの小型対戦ロボット競技」です。 本格的な対戦ロボット競技「かわさきロボット競技大会（かわロボ）」を参考に生まれました。 2025年9月の初大会以来、3Dプリンタの集い・電大杯・立命杯・JRRF…"
+      "description": "ミニかわロボ 組立体験ワークショップ＆ミニ大会 ミニかわロボを自分で組み立てて動かしながら、ロボットの仕組みを楽しく学べる初心者向けワークショップです。 後半には組み立てたロボでミニ大会（バトル）も実施します！ 組み立てたロボットは、そのままお持ち帰りいただけます。 同じ内容で 12月19日（土）も開催します ※締め切りました → 土曜開催のページはこちら ※今回（12/19・12/20）はベータ版（試験的な開催）です。 内容・キット構成・参加費などは今回限りのものであり、次回以降の開催で同じ内容を保証するものではありません。あらかじめご了承ください。 【ミニかわロボとは？】 「どこでも気軽にできる手のひらサイズの小型対戦ロボット競技」です。 本格的な対戦ロボット競技「かわさきロボット競技大会（かわロボ）」を参考に生まれました。…"
     },
     {
       "title": "電気回路 輪読会【秋葉原】#3",
@@ -598,8 +582,8 @@
       "event_url": "https://jssec-tech.connpass.com/event/415373/",
       "started_at": "2026/12/23 16:00",
       "place": "東京都",
-      "catch": "現地参加は12月18日(金)締め切り",
-      "description": "イベント概要 イベントタイトル：JSESC技術部会主催 AI脅威時代のスマホアプリセキュリティ 日付：2026年12月23日(水)15:45会場 16:00開始～17:30終了、17:30～懇親会 場所：サイボウズ様東京オフィス※ https://cybozu.co.jp/company/locations/tokyo/ 参加費用：無料 予定集客人数：30～40名 実施形態：前半のみハイブリッド（現地＋オンライン） 開催後懇親会：あり 17:30~19:00まで 登壇者：JSSEC技術部会 仲上、サイボウズ小西様、ラック宮崎様 ※入館時は参加される方に個別にQRコードを発行させていただきます 講演プログラム： AI時代のスマホへのサイバー脅威と欧州CRA(20分) JSSEC技術部会 部会長 仲上竜太（株式会社ラック）…"
+      "catch": "現地参加は12月21日(月)締め切り ※延長しました",
+      "description": "イベント概要 イベントタイトル：JSESC技術部会主催 AI脅威時代のスマホアプリセキュリティ 日付：2026年12月23日(水)15:45開場 16:00開始～ 17:30終了、17:30～懇親会 場所：サイボウズ様東京オフィス※ https://cybozu.co.jp/company/locations/tokyo/ 参加費用：無料 予定集客人数：30～40名 実施形態：前半のみハイブリッド（現地＋オンライン） 開催後懇親会：あり 17:30~19:00まで 登壇者：JSSEC技術部会 仲上、サイボウズ小西様、ラック宮崎様 ※入館時は参加される方に個別にQRコードを発行させていただきます 講演プログラム： AI時代のスマホへのサイバー脅威と欧州CRA(20分) JSSEC技術部会 部会長 仲上竜太（株式会社ラック）…"
     },
     {
       "title": "Wholesome Indies #22 ゲーム開発者交流会",
@@ -854,7 +838,7 @@
       "event_url": "https://mysql.connpass.com/event/416344/",
       "started_at": "2026/12/29 19:30",
       "place": "東京都",
-      "catch": "お店を予約したいので**12/18(金)16:30**で締め切りとさせていただきます！"
+      "catch": "【旨唐揚げと居酒メシ 居酒屋 】 ミライザカ 渋谷道玄坂店　で確定"
     }
   ]
 }
