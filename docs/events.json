@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T21:51:45Z",
+  "generated_at": "2026-12-20T22:05:49Z",
   "events": [
     {
       "title": "[KubeCon 参加レポート] 「KubeCon + CloudNativeCon Japan 2026」イベントレポート：デジタル：日立 - Hitachi Global",
@@ -42,7 +42,7 @@
       "vendor_event": true
     },
     {
-      "title": "[GitHub Universe] 日本から参加した3人が注目するGitHubの新機能は？ GitHub Universe 2026の会場で聞いた現場の本音 - CodeZine",
+      "title": "[GitHub Universe 参加レポート] 日本から参加した3人が注目するGitHubの新機能は？ GitHub Universe 2026の会場で聞いた現場の本音 - CodeZine",
       "event_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5Va3FLdFBXVmtiZWdWNGlXZXFqTTk3a0JCeXREZk5PaF9lamVncnBoWlBSdG1TNEk0aVNadnZHYXFQR2c1VWhxQ3NyLTdWQWdOSnc?oc=5",
       "started_at": "2026/11/20 17:00",
       "place": "San Francisco / オンライン",
@@ -63,14 +63,6 @@
       "started_at": "2026/11/26 06:03",
       "place": "San Jose / オンライン",
       "catch": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE4wb1pkcGxpRHFvZ2JpWVhZaGpfeEZmdlp1Sk52cXhpNHh1aVl5aUplTEhReml5UmtYLUVIcEVvT2pRZHlZMXU2N2VIQTl1QTQybTJDcG9WeWlieHR2YXdiS3lFME5ZUExsTHZr?oc=5\"",
-      "vendor_event": true
-    },
-    {
-      "title": "[AWS re:Invent 参加レポート] 『【AWS re:Invent2026 現地レポート】注目の新サービス・最新技術をスペシャリストが解説』というテーマのウェビナーを開催 - PR EDGE",
-      "event_url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFByWlNYUktJbVZweUZ6d0pxY1hEVmU4US1Bbl9NZm9CUTdIbFI5LWRPdGxvbUZKWV9IZVJNWXpSMEI3Zw?oc=5",
-      "started_at": "2026/11/26 17:00",
-      "place": "Las Vegas / オンライン",
-      "catch": "<a href=\"https://news.google.com/rss/articles/CBMiQkFVX3lxTFByWlNYUktJbVZweUZ6d0pxY1hEVmU4US1Bbl9NZm9CUTdIbFI5LWRPdGxvbUZKWV9IZVJNWXpSMEI3Zw?oc=5\" target=\"_blank\">『【AWS re:Invent2026 現地レポート】注目の新サービス・最",
       "vendor_event": true
     },
     {
@@ -114,14 +106,6 @@
       "vendor_event": true
     },
     {
-      "title": "[Google I/O 参加レポート] AEOサービス「Answer - ニコニコニュース",
-      "event_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBiVTVZZE1tNFlKUlFqNHVtMXdNOXVSc3RrUm9jM0tVSFpEWDJRMmtOWnU4NHJ5alV2eEhydVRVQ1Y3Y1R5LUpWYUFaT0tQbjFMTEdDSlRNYXgzMnpzN3FGSVQzQy1Fdw?oc=5",
-      "started_at": "2026/12/10 17:51",
-      "place": "Mountain View / オンライン",
-      "catch": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTFBiVTVZZE1tNFlKUlFqNHVtMXdNOXVSc3RrUm9jM0tVSFpEWDJRMmtOWnU4NHJ5alV2eEhydVRVQ1Y3Y1R5LUpWYUFaT0tQbjFMTEdDSlRNYXgzMnpzN3FGSVQzQy1Fdw?oc=5\" targe",
-      "vendor_event": true
-    },
-    {
       "title": "[Red Hat Summit] Red Hat、企業向けAI基盤を強化 「Red Hat AI 3.6」投入 - 디지털투데이",
       "event_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMUFoQUpTR2xSMk5DTDNMOU0xVjh2WS1KR1JSWW9ZSGZNMF9aRTYzazljVXpoUHpHODBPZ2JQSzBmWmpJamlEa0hXbFF4WW9hZk1jTlhNVFFFZVhIdFBoc2VKTzBvQUxmaHpIbk95RGVSdWhvVlNjcW82UWUwS0l1Z1dYN2h4bGtDbU5WQU9TcHBoOEtVMHV6aGVKcHpMOFlETEVrTDdTdDNUT2pnQzNr?oc=5",
       "started_at": "2026/12/17 14:52",
@@ -140,7 +124,7 @@
     {
       "title": "[KubeCon 参加レポート] 写真で見るKubeCon China 2026 - ThinkIT",
       "event_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE40VzZwWFozb2pZS3Rfd2dBdURPRUxvcVQxYmZ0NmlWUFdaLXlnUllkUmJtMEd6d2NLNFY4UlhaTWhGbV8wNDRSX3BGNA?oc=5",
-      "started_at": "2026/12/18 06:00",
+      "started_at": "2026/12/19 23:03",
       "place": "現地開催 / オンライン",
       "catch": "<a href=\"https://news.google.com/rss/articles/CBMiS0FVX3lxTE40VzZwWFozb2pZS3Rfd2dBdURPRUxvcVQxYmZ0NmlWUFdaLXlnUllkUmJtMEd6d2NLNFY4UlhaTWhGbV8wNDRSX3BGNA?oc=5\" target=\"_blank\">写真で見るKubeCon China 2026</",
       "vendor_event": true
@@ -148,74 +132,10 @@
     {
       "title": "[AWS re:Invent] 現地リポート AWS re:Invent 2026 - 日経クロステック",
       "event_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HLVVXTmxtRVVPVEl0SnBoVzdZQUdYTlZNTnpHdmhkTmVvSVFWY21OU01tTnQ1M2RjXzg4T1dyc1V4alh1R0NyOS1CSnBIcVFJSXExQjYzRU5ldS0tNmRF?oc=5",
-      "started_at": "2026/12/19 19:10",
+      "started_at": "2026/12/20 04:29",
       "place": "Las Vegas / オンライン",
       "catch": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HLVVXTmxtRVVPVEl0SnBoVzdZQUdYTlZNTnpHdmhkTmVvSVFWY21OU01tTnQ1M2RjXzg4T1dyc1V4alh1R0NyOS1CSnBIcVFJSXExQjYzRU5ldS0tNmRF?oc=5\" target=\"_blank\"",
       "vendor_event": true
-    },
-    {
-      "title": "もくもく＆LT会＠中野 #14",
-      "event_url": "https://nakano-tech-lounge.connpass.com/event/415001/",
-      "started_at": "2026/12/20 13:00",
-      "place": "東京都",
-      "catch": "",
-      "description": "主催者からのメッセージ 主にWebエンジニア（BtoB / バックエンド多め）の技術スキルを持つエンジニアを中心とした、もくもく&LT会を開催します。 以下のような言語 / プラットフォームに詳しいエンジニアが参加しますが、特に言語やプラットフォームは限定いたしません。 Azure AWS GitHub JavaScript C# ASP.NET Python PowerShell PostgreSQL SQL Server Windows Server 最近は生成AIを利用した開発に関するトピック・LTが多めです。個人でプロダクト開発を行っているエンジニアも多数参加しています。 開催概要 日時：2026/12/20(日) 13:00～18:00（12:45受け付け開始） 場所：東京都中野区中野2丁目30-5 中野アーバンビル Pleasanter Lounge 7F（JR中野駅 南口…"
-    },
-    {
-      "title": "【AI駆動開発】AIDDもくもく会（東京） #9 〜AI駆動開発で作業・相談・知見共有〜",
-      "event_url": "https://aid.connpass.com/event/414144/",
-      "started_at": "2026/12/20 13:00",
-      "place": "東京都",
-      "catch": "AI駆動ツールで作業・相談・知見共有（オフライン）",
-      "description": "会場は前回（#8）と同じ、御茶ノ水（燈株式会社）です。#7 までの紀尾井町とは別の会場です 最寄駅 東京メトロ千代田線「新御茶ノ水駅」直結（B2出口から徒歩約1分） JR中央線・総武線「御茶ノ水駅」聖橋口から徒歩1分 地図 https://maps.app.goo.gl/iE3Ddi9GbcZtH9S16 入館後は運営への断り無しに指示のあるエリア以外へ立ち入ることはおやめください 🪑 今回は試験的に席は運営が決めます 前回（#8）のアンケートで「誰かと座るルールがあってもよい」という声をいただいたので、今回は試験的に運営が席を決めます。 受付で、数字のカードとアルファベットのカードを1枚ずつお渡しします 前半（もくもくタイム①）は数字のテーブル、後半（もくもくタイム②）はアルファベットのテーブルに座ります…"
-    },
-    {
-      "title": "第8回マルチベンダーハンズオン会",
-      "event_url": "https://akymnetworklab.connpass.com/event/414809/",
-      "started_at": "2026/12/20 13:00",
-      "place": "東京都",
-      "catch": "疑似エンタープライズ環境の無線LAN",
-      "description": "マルチベンダーハンズオン会のおしらせ この会は何？ 名前のとおり、いろんなメーカーの機器を実際に触ってみよう！っていうゆるめの技術会です。ネットワークの構築を体験できます。 普段触らないベンダーや知らない機能に手を出して、みんなで「これ動く？」「設定どこ…？」って言いながら組んでいく、そんな感じの会を目指しています。 データシートや設定例・ドキュメントを開きつつ、わいわい相互通信できる構成をつくっていきましょう。 プレイアブル機材としてCiscoくんは出禁です。 第8回テーマ 今回はいままで要望が多かった無線LANの予定です。 軽率にルーターとスイッチの設定をしてライトに無線LANの設定をしてカジュアルにX認証をしましょう。 即席でチームに分かれて要件にあったネットワークをそれぞれのチームに構築していただきます。 対象者 基本的には誰でもOKですが、前提としてCompTIA…"
-    },
-    {
-      "title": "[秋葉原] 個人開発・自社アプリ開発 もくもく+ LT会 (初参加・初心者大歓迎！)",
-      "event_url": "https://weeyble-creative.connpass.com/event/415349/",
-      "started_at": "2026/12/20 13:00",
-      "place": "東京都",
-      "catch": "",
-      "description": "この会について (テーマ自由もくもく会+LT会) テーマ自由のもくもく会と、アプリ・サービス開発に関心のある方のLT会(任意参加、聞くだけでもOK)を組み合わせたイベントです。 コワーキングスペースに集まって開発や情報共有を行います。 もくもくする内容はアプリ・サービス開発に関係ないものでも全く問題ないです！ 初参加・初心者も大歓迎の会です。 これから開発を始めたい方や個人開発、スタートアップに興味がある方も気軽にご参加いただけます。 一人での開発に不安がある方や他の開発者との交流を求める方、家では集中できない方もぜひどうぞ。 LT（ライトニングトーク）について 5分以内のLTを募集しています！ サービス開発に関する事例や技術を共有したい方がおりましたら、フィードや下記Slackなどでご表明をお願いいたします。…"
-    },
-    {
-      "title": "だれでももくもく会（五反田・目黒・不動前）",
-      "event_url": "https://mokumoku-daredemo.connpass.com/event/411659/",
-      "started_at": "2026/12/20 13:30",
-      "place": "東京都",
-      "catch": "1人だと作業が進まない、職場以外の人と交流したいという方向けの誰でも参加可能なもくもく会です！",
-      "description": "五反田・目黒・不動前エリアで、「集中作業」を楽しみながら、気軽に参加できるもくもく会を開催しています！ 資格勉強や読書、日々の作業に集中したい方へ エンジニア以外の方も大歓迎！もちろんエンジニアの方の参加もOKです！ 参加者は20-30代の方向けです。 📍: 特徴 ポモドーロテクニックを活用し、短時間で効率よく集中！ エンジニア以外の方も安心して参加できる雰囲気 休憩時間には雑談タイムでリフレッシュ＆交流 ※ポモドーロテクニック：25分の作業と短い休息で作業時間と休息時間を分割する時間術 📆 日時 12/20㈰_13:30～16:00 13:15 開場 13:30～13:40 自己紹介、今日やること宣言 13:40～15:30 もくもく会 15:30-15:50 交流タイム 16:00 退場 ＊16:00以降は参加者同士でカフェで交流する「もぐもぐ会」を開催します！…"
-    },
-    {
-      "title": "ミニかわロボ組立体験ワークショップ＆ミニ大会（日曜）in Akiba Robolabo Meetup",
-      "event_url": "https://minikawa-robot.connpass.com/event/409776/",
-      "started_at": "2026/12/20 14:00",
-      "place": "東京都",
-      "catch": "組立て、動かして、戦わせよう！",
-      "description": "ミニかわロボ 組立体験ワークショップ＆ミニ大会 ミニかわロボを自分で組み立てて動かしながら、ロボットの仕組みを楽しく学べる初心者向けワークショップです。 後半には組み立てたロボでミニ大会（バトル）も実施します！ 組み立てたロボットは、そのままお持ち帰りいただけます。 同じ内容で 12月19日（土）も開催します ※締め切りました → 土曜開催のページはこちら ※今回（12/19・12/20）はベータ版（試験的な開催）です。 内容・キット構成・参加費などは今回限りのものであり、次回以降の開催で同じ内容を保証するものではありません。あらかじめご了承ください。 【ミニかわロボとは？】 「どこでも気軽にできる手のひらサイズの小型対戦ロボット競技」です。 本格的な対戦ロボット競技「かわさきロボット競技大会（かわロボ）」を参考に生まれました。…"
-    },
-    {
-      "title": "電気回路 輪読会【秋葉原】#3",
-      "event_url": "https://fffff.connpass.com/event/415381/",
-      "started_at": "2026/12/20 18:00",
-      "place": "東京都",
-      "catch": "カジュアル輪読会",
-      "description": "概要 例題と演習で学ぶ 電気回路を輪読で読み進めるカジュアルな勉強会です。 2~3週周期で集まり1回に1〜3章ずつ進めます。 毎回全員が読んできてその場で発表者を決める方式で行います。 例題と演習で学ぶ 電気回路 https://www.amazon.co.jp/dp/4627735820 3回目は6章の演習問題から8章までを予定しています。 ルール 費用：500円 開始時に自己紹介をお願いします 途中参加OK ドリンクの持ち込みOK ソフトドリンクを販売しています 電源・Wi-Fi・モニターは自由に利用できます 当日の参加表明もOKです！ 場所 東京都千代田区神田佐久間町3丁目37-1 山茂登ビル 3F 1Fに和食屋さん「さんほれ」さんの入ったビルの3Fです。ビルの南西端側にエレベーターがあります。さんほれさんに入らないようにお願いします。 分かりづらいので、こちらのGoogle…"
-    },
-    {
-      "title": "Hachioji.pm 2026忘年",
-      "event_url": "https://hachiojipm.connpass.com/event/415536/",
-      "started_at": "2026/12/20 18:00",
-      "place": "東京都",
-      "catch": "忘年会です",
-      "description": "本イベントは主に東京西部、神奈川西部のエンジニアの交流を目的としたものです。 普段エンジニア交流会は都心部、平日に多くおこなわれており、それらの補完を目指しています。 pmとついている様に、Perlユーザーが多くいますが、話題はPerlに限定されているわけではありません。 エンジニアであれば、お気軽に参加いただければと思います。 忘年会です いつものHachioji.pmではなく、忘年会です。 会場は八王子 稲湘です。予約名はイシダです。 地図 食べログ 費用は割り勘です、割り勘が許せない人はいい感じにセルフカウントをお願いします。 LTについて 必ずやっているLTは「今回ありません！」。もう会える事自体がイベントなので、LTとか（したければしてもよいですが！）設定しません！（というか、主催がLT用のPCもっていきたくなさすぎる一心です） 主催からの一言…"
     },
     {
       "title": "After AI Engineering Summit Tokyo 2026 Winter",
