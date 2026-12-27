@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T22:37:09Z",
+  "generated_at": "2026-12-27T22:45:28Z",
   "events": [
     {
       "title": "[KubeCon 参加レポート] 「KubeCon + CloudNativeCon Japan 2026」イベントレポート：デジタル：日立 - Hitachi Global",
@@ -114,14 +114,6 @@
       "vendor_event": true
     },
     {
-      "title": "[KubeCon 参加レポート] 写真で見るKubeCon China 2026 - ThinkIT",
-      "event_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE40VzZwWFozb2pZS3Rfd2dBdURPRUxvcVQxYmZ0NmlWUFdaLXlnUllkUmJtMEd6d2NLNFY4UlhaTWhGbV8wNDRSX3BGNA?oc=5",
-      "started_at": "2026/12/18 06:04",
-      "place": "現地開催 / オンライン",
-      "catch": "<a href=\"https://news.google.com/rss/articles/CBMiS0FVX3lxTE40VzZwWFozb2pZS3Rfd2dBdURPRUxvcVQxYmZ0NmlWUFdaLXlnUllkUmJtMEd6d2NLNFY4UlhaTWhGbV8wNDRSX3BGNA?oc=5\" target=\"_blank\">写真で見るKubeCon China 2026</",
-      "vendor_event": true
-    },
-    {
       "title": "[Microsoft Ignite 参加レポート] 通信業界は「AI-native」へ――Microsoft Ignite セッションレポート - Microsoft",
       "event_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOM2ZZWXZmRktOMlBVa05sRHI0VUdzOFY4NnYwTWJtSGpLZVRfX2tLcGctaUlwdGhFT1lNdlpITnhVRkZqMEZjZXEtWi16Z0JkTWhYYUFZZ3RxeU4wa0QxTTVnZlk4ZlY5a2JjU2VDS2hEMm9NRFJhZzdvUmFCNVhGRk5LYUpFTHRsUHI0eE56Ym5vMzdfUVFXT2pCRkF3MzV1dV9iYXBIYkxXTnBidG5tUzY5SjlQeGFfSFBsbw?oc=5",
       "started_at": "2026/12/18 18:37",
@@ -143,14 +135,6 @@
       "started_at": "2026/12/23 09:00",
       "place": "Las Vegas / オンライン",
       "catch": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxPTWJ0NlBBeklkUWFnaThDVHZ4MU02UDFyNkdwcHdjYjNDMVg5X3lUblJYaDdBTHRUMXRCVml5MjgwcldJU2drRGREdWxZeEV2REY1bnhNSjl2dEVsVVRoWE50OXZCbGhqcldGZnFneV",
-      "vendor_event": true
-    },
-    {
-      "title": "[AWS Summit Japan] 「AWS Summit Japan 2026 AI-DLC ハッカソン」最優秀賞のメンバーが審査・参加全社AIハッカソンを開催 - ニコニコニュース",
-      "event_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBUUVU5Qm9VeS1wSGFQaC1LZGx5bjhOa2R2OFlHVW1GZFdwemdFWW5MNDNaSXczZUZJOTlnTmp2TVV2b2dXYzBVTm90TWpzTjl0enVsV0xGZlFOY0pYRDQ5THVCcmsteWZaYXB4cTEzQmpsU3JGZEh3SjdJdw?oc=5",
-      "started_at": "2026/12/24 04:21",
-      "place": "東京 / オンライン",
-      "catch": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTFBUUVU5Qm9VeS1wSGFQaC1LZGx5bjhOa2R2OFlHVW1GZFdwemdFWW5MNDNaSXczZUZJOTlnTmp2TVV2b2dXYzBVTm90TWpzTjl0enVsV0xGZlFOY0pYRDQ5THVCcmsteWZaYXB4cTEzQm",
       "vendor_event": true
     },
     {
@@ -194,62 +178,6 @@
       "vendor_event": true
     },
     {
-      "title": "[AWS re:Invent] 現地リポート AWS re:Invent 2026 - 日経クロステック",
-      "event_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HLVVXTmxtRVVPVEl0SnBoVzdZQUdYTlZNTnpHdmhkTmVvSVFWY21OU01tTnQ1M2RjXzg4T1dyc1V4alh1R0NyOS1CSnBIcVFJSXExQjYzRU5ldS0tNmRF?oc=5",
-      "started_at": "2026/12/26 02:04",
-      "place": "Las Vegas / オンライン",
-      "catch": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HLVVXTmxtRVVPVEl0SnBoVzdZQUdYTlZNTnpHdmhkTmVvSVFWY21OU01tTnQ1M2RjXzg4T1dyc1V4alh1R0NyOS1CSnBIcVFJSXExQjYzRU5ldS0tNmRF?oc=5\" target=\"_blank\"",
-      "vendor_event": true
-    },
-    {
-      "title": "【高尾山開催】横浜アジャイル Trail Running Meetup#3・走り納め",
-      "event_url": "https://yokohama-agile.connpass.com/event/414040/",
-      "started_at": "2026/12/27 08:00",
-      "place": "東京都",
-      "catch": "横浜周辺でアジャイルを試行錯誤している人たちを中心とした会",
-      "description": "いつものMeetupを、たまには山で。 ご好評にお応えして3回目企画しました！！！ 横浜アジャイルのスピンオフ企画として、 みんなでトレイルランニングを楽しむイベント(通称：アジャトレ) を開催します！ 今回は、ただ走るだけではありません。 走る。歩く。話す。 地図を見る。状況を考える。 そして、みんなで判断しながら進む。 そんなトレランを楽しみたいと思っています。 🔰 初心者歓迎！ トレラン未経験でもOK 登りは基本歩きます シューズ・ザックのレンタルあり 途中離脱できるルートを想定 スマホアプリを使った簡単な地図読みも体験 速さやタイムは競いません 「トレラン、一度やってみたかった」 くらいの気持ちで大歓迎です🙌 🏃 テーマは「走って、話して、つながる。」 普段はイベント会場や懇親会で集まることの多い横浜アジャイル。…"
-    },
-    {
-      "title": "CoderDojo赤羽 #78",
-      "event_url": "https://coderdojo-akabane.connpass.com/event/415667/",
-      "started_at": "2026/12/27 09:30",
-      "place": "東京都",
-      "catch": "メンターとして参加の方・ご見学も大歓迎です！登録なしでも当日お気軽に覗きに来てください",
-      "description": "新型コロナウィルス感染対策につきまして 以下のような基準を設けます。皆様のご協力、ご了承をお願いします。 ご自宅で体温を計測のうえ、もし発熱や体調不良などある場合は参加をご遠慮ください 会場についたら手洗いや手指の消毒やうがいなど予防をお願いします 会場ではマスク着用をお願いします 会場ではソーシャルディスタンスの確保にご協力ください 下記のような状況になった場合、中止する可能性があります。ご了承ください。 会場、あるいは地区からの中止や自粛要請があった場合 主催者やメンターの欠員が多数出た場合 付近の小中学校の学級閉鎖や子ども向け地域活動の中止など、地域としての対策の動きが多く見られた場合 このイベントについて こちら から過去の開催レポートも見ることができます。 CoderDojo赤羽 とは 子どものためのプログラミング道場 です。 CoderDojo は世界的（日本は こちら…"
-    },
-    {
-      "title": "【データサイエンス好き】もくもく会",
-      "event_url": "https://datamoku.connpass.com/event/417104/",
-      "started_at": "2026/12/27 13:00",
-      "place": "東京都",
-      "catch": "作業は何でも！但し、「データサイエンスに興味あってその話題に抵抗がない」方を対象とします！",
-      "description": "特に注意 （会場を一緒に利用する上での信用に大きく関わるため、） ご参加の際は、事前に下記「集合時間・場所について」を必ずお読みください。 前提：グループ説明 https://datamoku.connpass.com/ 内容 作業対象は問わないもくもく会です。 但し、「データサイエンスに興味あってその話題に抵抗がない」方を対象とします！ ※（★0）もくもく会といっても、「きっちり集中作業の時間を設ける」方針ではなく、（せっかく顔合わせる機会ですので、）会話が盛り上がれば交流会的な感じにするイメージのゆるめな感じでやっています。 静かで綺麗なコワーキングスペースで、情報交換等もしながら一緒に如何でしょうか！？ ※電源やwifi、自販機、フリードリンクあります。 集合時間・場所について…"
-    },
-    {
-      "title": "【データサイエンスonly】もくもく会",
-      "event_url": "https://datamoku.connpass.com/event/417102/",
-      "started_at": "2026/12/27 15:30",
-      "place": "東京都",
-      "catch": "作業もデータサイエンス限定のもくもく会です！※「【データサイエンス好き】～」とは区別してます。",
-      "description": "特に注意 （会場を一緒に利用する上での信用に大きく関わるため、） ご参加の際は、事前に下記「集合時間・場所について」を必ずお読みください。 前提：グループ説明 https://datamoku.connpass.com/ 内容 作業対象をデータサイエンス関連に限定したもくもく会です。 （勉強始めたての方も大歓迎で、「データサイエンス取り組んでる」という共通点があってこそしやすい交流等ができればと思っての会です！） ※（★0）もくもく会といっても、「きっちり集中作業の時間を設ける」方針ではなく、（せっかく顔合わせる機会ですので、）会話が盛り上がれば交流会的な感じにするイメージのゆるめな感じでやっています。 静かで綺麗なコワーキングスペースで、情報交換等もしながら一緒に如何でしょうか！？ ※電源やwifi、自販機、フリードリンクあります。 集合時間・場所について…"
-    },
-    {
-      "title": "IoTLT アドカレ2026年振り返り忘年会 （※日程変更）",
-      "event_url": "https://iotlt.connpass.com/event/415776/",
-      "started_at": "2026/12/27 17:00",
-      "place": "東京都",
-      "catch": "アドベントカレンダー振り返り vol142",
-      "description": "イベントの開催に関するお知らせ ※ 12/26を予定していましたが、諸事情により12/27に変更になりました。 業界初?! IoT縛りの勉強会/LT会です！ IoT領域には関連する幅広い知識や技術があります。 また、アイディアやインスピレーションも重要です。 この会は個々が持っている知識や開発していることの情報共有や発信の場になります。 IoTに興味のある、ハードウェア/Webエンジニアの方を中心にどなたでもご参加できます！ 開催前後の交流ためのFBグループもあります！ https://www.facebook.com/groups/IoTLT 情報はこちらで流れてるので是非ご参加下さい！ 今回はラジオ配信がメイン 今年の IoTLTアドベントカレンダーを振り返り ながらみんなでおしゃべりする会です。…"
-    },
-    {
-      "title": "【26卒エンジニア】今年どうだった？鍋を囲む忘年会",
-      "event_url": "https://26er-newgrad-eng.connpass.com/event/414590/",
-      "started_at": "2026/12/27 19:00",
-      "place": "東京都",
-      "catch": "4月から働き始めて最近どうだいをいろんな会社の人と同じ鍋をつつきながら話す会",
-      "description": "26卒エンジニア、あつまれ！🍲 11月に続いて、12月も集まります！ 今回は鍋を囲む忘年会です。 4月からそれぞれの会社で働き始めて、気づけばもう年末。 「一年目振り返ってどうだった？」「最近なに作ってる？」「来年なにやりたい？」 そんな話を、鍋をつつきながらゆるくしませんか？ 前回も来てくれた人も、はじめましての人も大歓迎！ 会社の外にも、気軽に話せる同期ができたらうれしいです。 開催概要 日時：2026年12月27日（日）19:00〜 対象：26卒のエンジニア 会場：「鮨と酒日和 ととうお」東京駅 徒歩2分、大手町駅 徒歩1分 飲食費の目安 : 5000円（それぐらいのコースを予定してます！） 「26卒エンジニア！」について 26卒のエンジニアが、会社を越えて交流したり、仕事や技術の話をしたりするDiscordコミュニティです。飲み会も定期的に開いています！…"
-    },
-    {
       "title": "Akihabara Impromptu Linux Nomi",
       "event_url": "https://tlug.connpass.com/event/417090/",
       "started_at": "2026/12/29 07:30",
@@ -266,6 +194,14 @@
       "description": "概要 ビットコインとLightningの仕組みを基礎から学び、AIと一緒に実際に動くアプリを作る3時間の講座です。 ブロックチェーン、鍵とアドレス、トランザクション、チャネル、invoiceといった技術の基本を押さえたうえで、手元のテスト環境でノードを動かし、AIに指示を出して決済アプリを作るところまで進みます。 本物のビットコインは使いません。 すべてテスト用のネットワークで行います。 今回作るアプリ ① cafe3104のLightningレジ（ハンズオン①） Tokyo Bitcoin Baseのカフェ「cafe3104」のメニューを、Lightningで買えるレジです。 BTCPay Serverを手元のテスト環境（regtest）につなぎ、 メニューを選ぶ → QRで払う → 注文完了 までを作ります。 デモサイト：…"
     },
     {
+      "title": "【データサイエンスonly】もくもく会",
+      "event_url": "https://datamoku.connpass.com/event/417510/",
+      "started_at": "2026/12/29 14:00",
+      "place": "東京都",
+      "catch": "作業もデータサイエンス限定のもくもく会です！※「【データサイエンス好き】～」とは区別してます。",
+      "description": "特に注意 （会場を一緒に利用する上での信用に大きく関わるため、） ご参加の際は、事前に下記「集合時間・場所について」を必ずお読みください。 前提：グループ説明 https://datamoku.connpass.com/ 内容 作業対象をデータサイエンス関連に限定したもくもく会です。 （勉強始めたての方も大歓迎で、「データサイエンス取り組んでる」という共通点があってこそしやすい交流等ができればと思っての会です！） ※（★0）もくもく会といっても、「きっちり集中作業の時間を設ける」方針ではなく、（せっかく顔合わせる機会ですので、）会話が盛り上がれば交流会的な感じにするイメージのゆるめな感じでやっています。 静かで綺麗なコワーキングスペースで、情報交換等もしながら一緒に如何でしょうか！？ ※電源やwifi、自販機、フリードリンクあります。 集合時間・場所について…"
+    },
+    {
       "title": "技術コンサル・2026忘年会",
       "event_url": "https://artifactnoise.connpass.com/event/416443/",
       "started_at": "2026/12/29 18:00",
@@ -279,7 +215,7 @@
       "started_at": "2026/12/29 19:30",
       "place": "東京都",
       "catch": "次の案件を受ける？ タイムクラウドの西小倉さんに聞く、自社開発の時間を増やす目安",
-      "description": "カメラはオフのままで大丈夫です。マイクをミュートにして、聞くだけでもご参加いただけます。 AI時代のエンジニア起業戦略 〜ソロプレナーから事業拡大へ〜 全3回・各回独立開催。気になる回だけの参加も歓迎です。 自分のサービスを有料で使ってくれる会社が一社出てきた。次の案件を受けるか、その時間をサービスの改善に使うか。どう決めればよいでしょうか。 受託の仕事を続けるフリーランスも、会社員として個人開発に取り組む方も、時間と資金は限られています。工数管理ツール「TimeCrowd」を手がける西小倉 宏信さんと、自社プロダクトに使う時間を増やす判断の目安を考えます。 オンライン開催（Zoom）｜参加無料｜先着20名 ゲストへの質疑応答と、内山が事業アイデアの相談に答える公開メンタリングがあります。起業を決めていない方も、アイデアがまだない方も歓迎です。この回だけ、聞くだけでも参加できます。…"
+      "description": "好評につき増枠しました（20名 → 30名） カメラはオフのままで大丈夫です。マイクをミュートにして、聞くだけでもご参加いただけます。 AI時代のエンジニア起業戦略 〜ソロプレナーから事業拡大へ〜 全3回・各回独立開催。気になる回だけの参加も歓迎です。 自分のサービスを有料で使ってくれる会社が一社出てきた。次の案件を受けるか、その時間をサービスの改善に使うか。どう決めればよいでしょうか。 受託の仕事を続けるフリーランスも、会社員として個人開発に取り組む方も、時間と資金は限られています。工数管理ツール「TimeCrowd」を手がける西小倉 宏信さんと、自社プロダクトに使う時間を増やす判断の目安を考えます。 オンライン開催（Zoom）｜参加無料｜先着30名…"
     },
     {
       "title": "「MyNA/JPUG/JPOUG合同勉強会」後の懇親会",
@@ -287,6 +223,14 @@
       "started_at": "2026/12/29 19:30",
       "place": "東京都",
       "catch": "【旨唐揚げと居酒メシ 居酒屋 】 ミライザカ 渋谷道玄坂店　で確定"
+    },
+    {
+      "title": "【エンジニア起業勉強会 特別編】年末年始に考える、事業アイデアの見つけ方と検証方法",
+      "event_url": "https://connpass.com/event/417406/",
+      "started_at": "2026/12/30 19:30",
+      "place": "東京都",
+      "catch": "自分のプロダクトを作ってみたいエンジニアへ。開発を始める前に、誰に何を聞き、どう試すか。",
+      "description": "年末年始の休みに、自分のプロダクトを作ってみたい。そんな方のための90分です。 「何を作るか、まだ決まっていない」「アイデアはいくつかあるけれど、どれから試そう？」という方も、 起業するかどうかは未定という方も歓迎します。 「この作業、毎回手でやっているんですか？」と驚いた経験はありませんか。そこにプロダクトの種があるかもしれません。開発を始める前に、その人が前回どう対処したのか、どれだけ時間やお金をかけたのかを確かめてみましょう。 今回は、講師自身が事業を立ち上げた経験も交えながら、身近な困りごとや市場の変化からアイデアを見つけ、複数の案を比べ、開発前に小さく試す方法を紹介します。 年末年始に気になる案を一つ選び、年明けに誰に何を聞くか、どんな答えなら案を見直すか。 当日は、手元で具体的に書き出す時間を設けます。…"
     }
   ]
 }
