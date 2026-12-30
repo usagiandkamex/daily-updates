@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T02:08:39Z",
+  "generated_at": "2026-12-30T00:05:00Z",
   "events": [
     {
       "title": "[KubeCon 参加レポート] 「KubeCon + CloudNativeCon Japan 2026」イベントレポート：デジタル：日立 - Hitachi Global",
@@ -31,14 +31,6 @@
       "started_at": "2026/11/05 17:00",
       "place": "San Francisco / オンライン",
       "catch": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE5SOXRwZGVSZnBEd0FoMk1TcUZzTXhNVE5LV3NQNEN1d2RPOUptOV9aWFNrQ3E3cFBmdV81OWNDTTFFUlN6RFJQT3hEZTlzUXZRZzZoYmVTM0Rpb2Q1b0tGa0xuYWdqdjg1?oc=5\" tar",
-      "vendor_event": true
-    },
-    {
-      "title": "[GitHub Universe 参加レポート] AIでコードを書く「その先」に何があるのか？GitHub責任者が示したソフト開発の新構想 - ビジネス+IT",
-      "event_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9vSEN5WGhCbFpaWk5pS3NlTWhOcDVlcEpRRmlPRHZvZXU0cjVCY29pRzVFcUxQQWxPQThyaDFwVEJfaUZMNHNTY3hSMG8tRm1qend3?oc=5",
-      "started_at": "2026/11/05 17:00",
-      "place": "San Francisco / オンライン",
-      "catch": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE9vSEN5WGhCbFpaWk5pS3NlTWhOcDVlcEpRRmlPRHZvZXU0cjVCY29pRzVFcUxQQWxPQThyaDFwVEJfaUZMNHNTY3hSMG8tRm1qend3?oc=5\" target=\"_blank\">AIでコードを書く「その先」に",
       "vendor_event": true
     },
     {
@@ -106,27 +98,11 @@
       "vendor_event": true
     },
     {
-      "title": "[Open Source Summit Japan] LF Researchが「日本のOSSの現状 2026」を公開、LFとIPAが「Open Data Spaces Foundation」設立に向け覚書を締結、ほか - ThinkIT",
-      "event_url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBHQzV4WTA4QVhuc0ZsWjhoZzUtdVFtcEVVQ0NvSzY2b1ZjRXpUOE1rMzkzZF95bFQ1eUJQU3VQak10LXVNSm1HM0NFMA?oc=5",
-      "started_at": "2026/12/08 17:00",
-      "place": "東京 / オンライン",
-      "catch": "<a href=\"https://news.google.com/rss/articles/CBMiS0FVX3lxTFBHQzV4WTA4QVhuc0ZsWjhoZzUtdVFtcEVVQ0NvSzY2b1ZjRXpUOE1rMzkzZF95bFQ1eUJQU3VQak10LXVNSm1HM0NFMA?oc=5\" target=\"_blank\">LF Researchが「日本のOSSの現状 20",
-      "vendor_event": true
-    },
-    {
       "title": "[GitHub Universe] Universe 2025 (Tufty) Badge で DOOM を動かしてみたけど、一筋縄ではいかなかった話 - 株式会社CAM",
       "event_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1YWFBIaGljYlRzTEs0M3NYR2lhdFhJZlpHMnRDOXQybEtWTVF5MUxRNExnZExKUFRnRk96Y0xYTHVIdFJqSHlGMWlFOU53T28wVTlGcTQ3ZnpzdzdFeU5DdTJR?oc=5",
       "started_at": "2026/12/17 17:00",
       "place": "San Francisco / オンライン",
       "catch": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE1YWFBIaGljYlRzTEs0M3NYR2lhdFhJZlpHMnRDOXQybEtWTVF5MUxRNExnZExKUFRnRk96Y0xYTHVIdFJqSHlGMWlFOU53T28wVTlGcTQ3ZnpzdzdFeU5DdTJR?oc=5\" target=\"_bl",
-      "vendor_event": true
-    },
-    {
-      "title": "[Microsoft Ignite 参加レポート] 通信業界は「AI-native」へ――Microsoft Ignite セッションレポート - Microsoft",
-      "event_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOM2ZZWXZmRktOMlBVa05sRHI0VUdzOFY4NnYwTWJtSGpLZVRfX2tLcGctaUlwdGhFT1lNdlpITnhVRkZqMEZjZXEtWi16Z0JkTWhYYUFZZ3RxeU4wa0QxTTVnZlk4ZlY5a2JjU2VDS2hEMm9NRFJhZzdvUmFCNVhGRk5LYUpFTHRsUHI0eE56Ym5vMzdfUVFXT2pCRkF3MzV1dV9iYXBIYkxXTnBidG5tUzY5SjlQeGFfSFBsbw?oc=5",
-      "started_at": "2026/12/18 18:37",
-      "place": "Chicago / オンライン",
-      "catch": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxOM2ZZWXZmRktOMlBVa05sRHI0VUdzOFY4NnYwTWJtSGpLZVRfX2tLcGctaUlwdGhFT1lNdlpITnhVRkZqMEZjZXEtWi16Z0JkTWhYYUFZZ3RxeU4wa0QxTTVnZlk4ZlY5a2JjU2VDS2",
       "vendor_event": true
     },
     {
@@ -162,11 +138,11 @@
       "vendor_event": true
     },
     {
-      "title": "[AWS Summit Japan] AWS Summit Japan 2024 参加レポート - NEC",
-      "event_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOY1dwaVJkSUtrRG5YdTNKaUFjYWhyYnRZbWZWSXNhUHRIN2Z2S1NrY1oxWE9OTkRmaW5FQkJvLVI1MVVXVkhuZ0Q2N0dBRWVDU0wtb3U2UFpfeTlmZFFTQzhWZ0Raa3ZRWVdNX25ETkh5dlNxbU9WX01QYzk3YmhqdEpJamdabjBma3Q4WlBfT01FdzZEbkVWSklDOWROVG8?oc=5",
-      "started_at": "2026/12/24 19:24",
+      "title": "[AWS Summit Japan 参加レポート] まだ人力？！生成AIを使ったクラウド運用効率化を始めよう ～AWS Summit Japan 2026 登壇レポート～ - NEC",
+      "event_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZjRZUXhSc0NiVnhUbG52YTlIRmtnbEpUbEEzUnI2UzBDMXN3dmR5cjZVR1dETkJNWEUtUHRLbkVHTjQwTE5CSWFYX1JpeDMzcFltbTJVVTVSd3lMdTBSRFh6SVNKNXRpNkZ1ZUpWakV3NkRSamZucmtlUWhQMGYxV1hzZVg4cUQ4dHUzUHVNT2tyWFdPZnBJS3NvY1hwajRhczVwVHNPSjJNSU9KZWs0TklYWXZ0NjRfZGhTcFdDVmNTQ0s1RUNPaQ?oc=5",
+      "started_at": "2026/12/24 19:43",
       "place": "東京 / オンライン",
-      "catch": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxOY1dwaVJkSUtrRG5YdTNKaUFjYWhyYnRZbWZWSXNhUHRIN2Z2S1NrY1oxWE9OTkRmaW5FQkJvLVI1MVVXVkhuZ0Q2N0dBRWVDU0wtb3U2UFpfeTlmZFFTQzhWZ0Raa3ZRWVdNX25ETk",
+      "catch": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZjRZUXhSc0NiVnhUbG52YTlIRmtnbEpUbEEzUnI2UzBDMXN3dmR5cjZVR1dETkJNWEUtUHRLbkVHTjQwTE5CSWFYX1JpeDMzcFltbTJVVTVSd3lMdTBSRFh6SVNKNXRpNkZ1ZUpWak",
       "vendor_event": true
     },
     {
@@ -186,83 +162,12 @@
       "vendor_event": true
     },
     {
-      "title": "[AWS re:Invent] 現地リポート AWS re:Invent 2026 - 日経クロステック",
-      "event_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HLVVXTmxtRVVPVEl0SnBoVzdZQUdYTlZNTnpHdmhkTmVvSVFWY21OU01tTnQ1M2RjXzg4T1dyc1V4alh1R0NyOS1CSnBIcVFJSXExQjYzRU5ldS0tNmRF?oc=5",
-      "started_at": "2026/12/26 02:04",
-      "place": "Las Vegas / オンライン",
-      "catch": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HLVVXTmxtRVVPVEl0SnBoVzdZQUdYTlZNTnpHdmhkTmVvSVFWY21OU01tTnQ1M2RjXzg4T1dyc1V4alh1R0NyOS1CSnBIcVFJSXExQjYzRU5ldS0tNmRF?oc=5\" target=\"_blank\"",
-      "vendor_event": true
-    },
-    {
       "title": "[Microsoft Ignite 参加レポート] 【Microsoft Ignite 2026】Power BIの新機能も「IQ」まわりだった - Howl.link",
       "event_url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFB3cHVLTUMyVVQyNUFVVWM2OXpPOEg0dmZKSnE3ZmlFM2d3OGluVk1JRnVSVTZPT1h6UnNj?oc=5",
       "started_at": "2026/12/28 14:25",
       "place": "Chicago / オンライン",
       "catch": "<a href=\"https://news.google.com/rss/articles/CBMiO0FVX3lxTFB3cHVLTUMyVVQyNUFVVWM2OXpPOEg0dmZKSnE3ZmlFM2d3OGluVk1JRnVSVTZPT1h6UnNj?oc=5\" target=\"_blank\">【Microsoft Ignite 2026】Power BIの新機能も「IQ」まわりだった<",
       "vendor_event": true
-    },
-    {
-      "title": "Akihabara Impromptu Linux Nomi",
-      "event_url": "https://tlug.connpass.com/event/417090/",
-      "started_at": "2026/12/29 07:30",
-      "place": "東京都",
-      "catch": "",
-      "description": "Akihabara Impromptu Linux Nomi With a member of a Linux user group in North Carolina visiting Tokyo and some former members also living here, we thought it would be a good excuse to get together for an impromptu nomikai in Akihabara. Come along for some drinks, food, and informal conversation about Linux, open source, technology, or whatever else comes up. There are no scheduled talks or…"
-    },
-    {
-      "title": "【デジタルデトックス】【運動不足も解消】もくもく会",
-      "event_url": "https://kintech.connpass.com/event/413524/",
-      "started_at": "2026/12/29 09:00",
-      "place": "東京都",
-      "catch": "集中時間・運動・交流、すべて叶う！",
-      "description": "🧠【年末年始特別版】デジタルデトックス × もくもく勉強会 × リフレッシュ運動 📆 タイムテーブル（9:00〜21:00） 時間 内容 9:00〜9:15 受付・自己紹介・目標共有 9:15〜10:05 もくもくタイム①（50分） 10:05〜10:20 運動①（15分） 10:20〜11:10 もくもくタイム②（50分） 11:10〜11:25 運動②（15分） 11:25〜12:15 もくもくタイム③（50分） 12:15〜13:35 🍱 昼食休憩（80分） 13:35〜13:45 食後のリラックスタイム（10分） 13:45〜14:05 💤 お昼寝（20分） 14:05〜14:15 起床・軽いストレッチ（10分） 14:15〜15:05 もくもくタイム④（50分） 15:05〜15:20 運動③（15分） 15:20〜16:10 もくもくタイム⑤（50分）…"
-    },
-    {
-      "title": "AIと始めるビットコインアプリ開発超入門講座",
-      "event_url": "https://connpass.com/event/416460/",
-      "started_at": "2026/12/29 13:00",
-      "place": "東京都",
-      "catch": "",
-      "description": "概要 ビットコインとLightningの仕組みを基礎から学び、AIと一緒に実際に動くアプリを作る3時間の講座です。 ブロックチェーン、鍵とアドレス、トランザクション、チャネル、invoiceといった技術の基本を押さえたうえで、手元のテスト環境でノードを動かし、AIに指示を出して決済アプリを作るところまで進みます。 本物のビットコインは使いません。 すべてテスト用のネットワークで行います。 今回作るアプリ ① cafe3104のLightningレジ（ハンズオン①） Tokyo Bitcoin Baseのカフェ「cafe3104」のメニューを、Lightningで買えるレジです。 BTCPay Serverを手元のテスト環境（regtest）につなぎ、 メニューを選ぶ → QRで払う → 注文完了 までを作ります。 デモサイト：…"
-    },
-    {
-      "title": "【データサイエンスonly】もくもく会",
-      "event_url": "https://datamoku.connpass.com/event/417510/",
-      "started_at": "2026/12/29 14:00",
-      "place": "東京都",
-      "catch": "作業もデータサイエンス限定のもくもく会です！※「【データサイエンス好き】～」とは区別してます。",
-      "description": "特に注意 （会場を一緒に利用する上での信用に大きく関わるため、） ご参加の際は、事前に下記「集合時間・場所について」を必ずお読みください。 前提：グループ説明 https://datamoku.connpass.com/ 内容 作業対象をデータサイエンス関連に限定したもくもく会です。 （勉強始めたての方も大歓迎で、「データサイエンス取り組んでる」という共通点があってこそしやすい交流等ができればと思っての会です！） ※（★0）もくもく会といっても、「きっちり集中作業の時間を設ける」方針ではなく、（せっかく顔合わせる機会ですので、）会話が盛り上がれば交流会的な感じにするイメージのゆるめな感じでやっています。 静かで綺麗なコワーキングスペースで、情報交換等もしながら一緒に如何でしょうか！？ ※電源やwifi、自販機、フリードリンクあります。 集合時間・場所について…"
-    },
-    {
-      "title": "技術コンサル・2026忘年会",
-      "event_url": "https://artifactnoise.connpass.com/event/416443/",
-      "started_at": "2026/12/29 18:00",
-      "place": "東京都",
-      "catch": "",
-      "description": "随分長くやってなかった「技術コンサル会」 突然の忘年会！！！（もう１年立つの？） 色んな事があり、AIの進化も肌で感じたので、良い話反省の話を皆さんと共に。 二次会も予定中！"
-    },
-    {
-      "title": "【データサイエンス好き】もくもく会",
-      "event_url": "https://datamoku.connpass.com/event/417521/",
-      "started_at": "2026/12/29 19:00",
-      "place": "東京都",
-      "catch": "作業は何でも！但し、「データサイエンスに興味あってその話題に抵抗がない」方を対象とします！",
-      "description": "特に注意 （会場を一緒に利用する上での信用に大きく関わるため、） ご参加の際は、事前に下記「集合時間・場所について」を必ずお読みください。 前提：グループ説明 https://datamoku.connpass.com/ 内容 作業対象は問わないもくもく会です。 但し、「データサイエンスに興味あってその話題に抵抗がない」方を対象とします！ ※（★0）もくもく会といっても、「きっちり集中作業の時間を設ける」方針ではなく、（せっかく顔合わせる機会ですので、）会話が盛り上がれば交流会的な感じにするイメージのゆるめな感じでやっています。 静かで綺麗なコワーキングスペースで、情報交換等もしながら一緒に如何でしょうか！？ ※電源やwifi、自販機、フリードリンクあります。 集合時間・場所について…"
-    },
-    {
-      "title": "【エンジニア起業勉強会 #3】受託開発から自社プロダクトへ。いつ、どうシフトする？",
-      "event_url": "https://incubation-base.connpass.com/event/416639/",
-      "started_at": "2026/12/29 19:30",
-      "place": "東京都",
-      "catch": "次の案件を受ける？ タイムクラウドの西小倉さんに聞く、自社開発の時間を増やす目安",
-      "description": "好評につき再増枠しました（20名 → 30名 → 40名） カメラはオフのままで大丈夫です。マイクをミュートにして、聞くだけでもご参加いただけます。 AI時代のエンジニア起業戦略 〜ソロプレナーから事業拡大へ〜 対談シリーズ全3回と、12月30日の特別編を開催します。各回独立で、気になる回だけ参加できます。 自分のサービスを有料で使ってくれる会社が一社出てきた。次の案件を受けるか、その時間をサービスの改善に使うか。どう決めればよいでしょうか。 受託の仕事を続けるフリーランスも、会社員として個人開発に取り組む方も、時間と資金は限られています。工数管理ツール「TimeCrowd」を手がける西小倉 宏信さんと、自社プロダクトに使う時間を増やす判断の目安を考えます。 オンライン開催（Zoom）｜参加無料｜先着40名…"
-    },
-    {
-      "title": "「MyNA/JPUG/JPOUG合同勉強会」後の懇親会",
-      "event_url": "https://mysql.connpass.com/event/416344/",
-      "started_at": "2026/12/29 19:30",
-      "place": "東京都",
-      "catch": "【旨唐揚げと居酒メシ 居酒屋 】 ミライザカ 渋谷道玄坂店　で確定"
     },
     {
       "title": "【エンジニア起業勉強会 特別編】年末年始に考える、事業アイデアの見つけ方と検証方法",
