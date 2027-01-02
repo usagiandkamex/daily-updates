@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T23:58:24Z",
+  "generated_at": "2027-01-02T00:26:18Z",
   "events": [
     {
       "title": "[Google I/O 参加レポート] OpenAI、GPT-6 AstraとCodexをGoogle CloudのModel Gardenで提供へ - ニュースと統計 - IndexBox",
@@ -23,6 +23,14 @@
       "started_at": "2026/11/05 17:00",
       "place": "San Francisco / オンライン",
       "catch": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE5SOXRwZGVSZnBEd0FoMk1TcUZzTXhNVE5LV3NQNEN1d2RPOUptOV9aWFNrQ3E3cFBmdV81OWNDTTFFUlN6RFJQT3hEZTlzUXZRZzZoYmVTM0Rpb2Q1b0tGa0xuYWdqdjg1?oc=5\" tar",
+      "vendor_event": true
+    },
+    {
+      "title": "[Microsoft Ignite 参加レポート] Microsoft Ignite 2026が11月17日に開幕、基調講演と視聴方法 - Pasquale Pillitteri",
+      "event_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOXBLdjZHT09taVhqTVMwN25IUDdQR2M2bzJHeWhzWVJ5TUlBSFBwUXBjdzd3aFFWRlA4YTlKYWMtZm1SejBVRmJUdGZOREJLbVZ3Z2o3dDlaYTIwS3R1OWN3WFEzeWxXS245cnBCYVVpTllWTnRmYjBHM3lqYVExbmhKaHVaSjlMOHVnTl85SjM2QQ?oc=5",
+      "started_at": "2026/11/09 17:00",
+      "place": "Chicago / オンライン",
+      "catch": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxPOXBLdjZHT09taVhqTVMwN25IUDdQR2M2bzJHeWhzWVJ5TUlBSFBwUXBjdzd3aFFWRlA4YTlKYWMtZm1SejBVRmJUdGZOREJLbVZ3Z2o3dDlaYTIwS3R1OWN3WFEzeWxXS245cnBCYV",
       "vendor_event": true
     },
     {
@@ -108,7 +116,7 @@
     {
       "title": "[AWS re:Invent 参加レポート] Cloudbase Blog 第16回 AWS re:Invent 2026 現地レポート「攻撃が届かないCriticalより 届くHighを先に直す」 1枚目の写真・画像 - ScanNetSecurity",
       "event_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE95MXRMMTNwWGhteHY1ejhzRUNFWVdCcnhhWUtMcklQMExqZ1VudEt3c1U3bFlHU2swblF0ZjJjZHpVZHB2SVo1UnRtaHNQTlk4Rm4tOVJyYlZUVldYYWtpeV9TUUpqa2xpUWZTeW1JWWIyMS1NU3F6WnJB?oc=5",
-      "started_at": "2026/12/24 08:15",
+      "started_at": "2026/12/24 17:00",
       "place": "Las Vegas / オンライン",
       "catch": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE95MXRMMTNwWGhteHY1ejhzRUNFWVdCcnhhWUtMcklQMExqZ1VudEt3c1U3bFlHU2swblF0ZjJjZHpVZHB2SVo1UnRtaHNQTlk4Rm4tOVJyYlZUVldYYWtpeV9TUUpqa2xpUWZTeW1JWW",
       "vendor_event": true
@@ -127,6 +135,14 @@
       "started_at": "2026/12/25 07:00",
       "place": "Las Vegas / オンライン",
       "catch": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTE9FaENwNlcxY0MteVRzd3ZWZHZYem5IcW5KVW5PRjQwVzNyeHkxQWFWSVl0SFRvVjZBd25pT0h4bXB6bzFlNWRvYVFXcU56RHZNMUE?oc=5\" target=\"_blank\">Agentic時代の基盤再設計と",
+      "vendor_event": true
+    },
+    {
+      "title": "[AWS re:Invent] 現地リポート AWS re:Invent 2026 - 日経クロステック",
+      "event_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HLVVXTmxtRVVPVEl0SnBoVzdZQUdYTlZNTnpHdmhkTmVvSVFWY21OU01tTnQ1M2RjXzg4T1dyc1V4alh1R0NyOS1CSnBIcVFJSXExQjYzRU5ldS0tNmRF?oc=5",
+      "started_at": "2027/01/01 20:00",
+      "place": "Las Vegas / オンライン",
+      "catch": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HLVVXTmxtRVVPVEl0SnBoVzdZQUdYTlZNTnpHdmhkTmVvSVFWY21OU01tTnQ1M2RjXzg4T1dyc1V4alh1R0NyOS1CSnBIcVFJSXExQjYzRU5ldS0tNmRF?oc=5\" target=\"_blank\"",
       "vendor_event": true
     },
     {
